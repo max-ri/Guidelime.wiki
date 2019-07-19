@@ -28,7 +28,7 @@ Example: `[NX 6-12 Dun Morogh]`
 
 #### `GA` Faction / races / classes this guide applies to
 
-Here you can set what players will be seeing your guide in the guides list. You can put any combination of a faction, races, or classes here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For guides for the starting zones you would put the respective races here. Later guides would only specify the factiond. Maybe you are writing a guide only for a specific class? (Maybe for one of the lengthy class quest chains?) You can then put that class here and only players of that class will be able to see and select this guide.
+Here you can set what players will be seeing your guide in the guides list. You can put any combination of a faction, races, or classes here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For guides for the starting zones you would put the respective races here. Later guides would only specify the faction. Maybe you are writing a guide only for a specific class? (Maybe for one of the lengthy class quest chains?) You can then put that class here and only players of that class will be able to see and select this guide.
 
 Example: `[GA Dwarf,Gnome]`
 
