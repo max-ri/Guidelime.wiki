@@ -2,7 +2,7 @@
 
 Guides are written as simple text files where each line describes one step of the guide. In order to make use of the different features of the addon certain codes can be inserted. These codes are always put in brackets `[]` starting with a capital letters (such as `QA` for accepting or quest, `G` go to coordinates and so on) which defines what kind of code it is.
 
-This page contains complete explanations containg all possible features. In order to get a quick overview you can also take a look at the [Cheat sheet](WriteAGuide-CheatSheet).
+This page contains complete explanations containg all possible features. In order to get a quick overview you can also take a look at the [Cheatsheet](WriteAGuide-CheatSheet).
 
 The following codes can be used:
 
