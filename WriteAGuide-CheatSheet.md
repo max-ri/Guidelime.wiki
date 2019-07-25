@@ -4,4 +4,12 @@
 * Turn in a quest: `Turn in [QT123]`
 * Complete a quest: `Complete [QC123]`
 * Go to a location: `Go to [G12,34 Stormwind City]`
+* Be at a certain level: `Grind until [XP18]`
+
+* Hearth: `[H]Hearth to Thelsamar`
+* Fly: `[F]Fly to Thelsamar`
+* Visit trainer: `[T]Get new skills at your trainer`
+* Set heartstone: `[S]Set hearth in Goldshire`
+* Get flight point: `[P]Activate the flight point in Thelsamar`
+* Vendor/Repair: `You can [V]sell vendor loot and resupply and [R]repair here`
 
