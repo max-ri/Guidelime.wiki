@@ -102,11 +102,13 @@ Steps which only tell the player how to get to the place where he needs to go ne
 
 #### `H` Use hearthstone
 
-Example: `[H]Hearth to Thelsamar`
+Example: `Hearth to [H Thelsamar]`
 
 #### `F` Take a flight
 
-Example: `[F]Fly to Thelsamar`
+Selecting the right flight from the map is a planned feature of the addon. If you use below syntax with specifying the exact name of the flight location, automation will be available in your guide as soon as this will be implemented.
+
+Example: `Fly to [F Thelsamar]`
 
 ### Other codes for steps without automatic completion detection
 
@@ -118,13 +120,13 @@ Example: `[T]Get new skills at your trainer`
 
 #### `S` Set hearthstone
 
-Example : `[S]Set hearth in Goldshire`
+Example : `Set hearth in [S Goldshire]`
 
 #### `P` Get a new flight point
 
 Detection of whether the player has activated a flight path is not (yet) built in. This might or might not be added at a later time.
 
-Example: `[P]Activate the flight point in Thelsamar`
+Example: `Activate the flight point in [P Thelsamar]`
 
 #### `V` Vendor / `R` Repair
 
