@@ -6,10 +6,10 @@
 * Go to a location: `Go to [G12,34 Stormwind City]`
 * Be at a certain level: `Grind until [XP18]`
 
-* Hearth: `[H]Hearth to Thelsamar`
-* Fly: `[F]Fly to Thelsamar`
+* Hearth: `Hearth to [H Thelsamar]`
+* Fly: `Fly to [F Thelsamar]`
 * Visit trainer: `[T]Get new skills at your trainer`
-* Set heartstone: `[S]Set hearth in Goldshire`
-* Get flight point: `[P]Activate the flight point in Thelsamar`
+* Set hearthstone: `Set hearth in [S Goldshire]`
+* Get flight point: `Activate the flight point in [P Thelsamar]`
 * Vendor/Repair: `You can [V]sell vendor loot and resupply and [R]repair here`
 
