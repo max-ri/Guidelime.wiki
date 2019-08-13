@@ -9,7 +9,7 @@ Hakurai -<br>しくしく | 1-30 | Hakurai (しくしく Shikushiku) | another v
 Judgement | 1-15 | Judgement | | * | ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Judgement](www.twitch.tv/judgement_classicwow)
 MarkyMark | 1-20 | MarkyMark | best suited for a group of at least 2, if not 3+ | * | ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[MarkyMark](www.twitch.tv/darealmarkymark)
 Sage Guide | 1-15 | Sage | Speed runners whose videos helped make this guide possible include Varrak, Xrewz, Bornlesszero and Judgement so make sure to check them out. | * | [sage-guide.netlify.com](https://sage-guide.netlify.com)
-TUGs - The Ultimate (Leveling) Guides | 1-60 | TUGs - The Unprofessional Gamer | | * | ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV)
+TUGs - The Ultimate (Leveling) Guides | 1-60 | TUGs - The Unprofessional Gamer | | * | ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV)<br>![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv)
 Will Scarlett Ohara - Night Elf Hunter | 1-12 | Will Scarlett Ohara | Night Elf Hunter guide for Classic Launch Mess | * |
 
 *: This guide is already included with Guidelime. Downloading separately is not required.
