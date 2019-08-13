@@ -2,7 +2,7 @@
 
 ### Alliance
 
-Name | Level range | Guide(/Guidelime) author | Guide description | Download link | Additional links
+Name | Level range | Guide (/Guidelime) author | Guide description | Download link | Additional links
 ---- | ----------- | -------------------------------- | ----------------- | ------------- | ----------------
 Hakurai - Cowcium | 1-30 | Hakurai (Cowcium) | based on [his video guide](https://www.youtube.com/playlist?list=PLiIDj0gsjp3Ci8YDgs12T83TWYvzQymHn) | * | ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran)  <br> ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](www.twitch.tv/hakurai)
 Hakurai -<br>しくしく | 1-30 | Hakurai (しくしく Shikushiku) | another version of [his video guide](https://www.youtube.com/playlist?list=PLiIDj0gsjp3Ci8YDgs12T83TWYvzQymHn) | * | ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) <br>![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](www.twitch.tv/hakurai)<br>![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV)<br>[KOABD](https://www.guilded.gg/KOABD)
@@ -16,7 +16,7 @@ Will Scarlett Ohara - Night Elf Hunter | 1-12 | Will Scarlett Ohara | Night Elf 
 
 ### Horde
 
-Name | Level range | Guide(/Guidelime) author | Guide description | Download link | Additional links
+Name | Level range | Guide (/Guidelime) author | Guide description | Download link | Additional links
 ---- | ----------- | -------------------------------- | ----------------- | ------------- | ----------------
 Cauthon Luck | 1-10 | Cauthon Luck (しくしく Shikushiku) | Made from Cauthon Luck's Video Guide | * | ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Cauthon Luck](www.twitch.tv/cauthonluck)<br>![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV)<br>[KOABD](https://www.guilded.gg/KOABD)
 Ettern | 1-16 | Ettern | | * | www.dreamstate.gg
