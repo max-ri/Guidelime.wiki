@@ -31,6 +31,8 @@ Example: `[D My personal guide to the *gnome/dwarf* starting zone \\https://gith
 
 Whenever this is set and a player finishes your guide the user can proceed with the guide named here with only one click. So if you are writing a series of guides this should be used to connect one guide of the series with the next.
 
+If a guide contains multiple `NX` codes, different routes are offered as alternatives. A link to each guide is presented.
+
 Example: `[NX 6-12 Dun Morogh]`
 
 #### `GA` Faction / races / classes this guide applies to
