@@ -46,6 +46,12 @@
 *: A demo of this guide is included with Guidelime.
 
 ### Horde
+
+- [Bustea's Tauren](https://www.curseforge.com/wow/addons/guidelime_busteas-12-60-tauren)
+  - **Level range**: 12-21
+  - **Guide author**: Bustea
+  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
+
 - Cauthon Luck *
   - **Level range**: 1-10
   - **Guide author**: Cauthon Luck
