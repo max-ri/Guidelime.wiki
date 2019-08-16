@@ -42,10 +42,10 @@ Part 5.lua
 Part 6.lua
 ```
 
-This is pretty much all there is to do. Once you have saved the toc-file you can test if your addon gets loaded correctly in game. After each modification of a toc-file a restart of the client is required. Also be sure to switch on an Alliance character when testing an Alliance guide or a character of the correct class/race when testing a class/race-specific guide. Otherwise you won't be able to see the guide.
+This is pretty much all there is to do. Once you have saved the toc-file you can test if your addon gets loaded correctly in game. After each modification of a toc-file a restart of the client is required. Also be sure to switch on a character of the correct faction/class/race when testing a faction/class/race-specific guide. Otherwise you won't be able to see the guide.
 
 Once you are happy with the result you can put your addon into a zip file and share it with people.
-You can upload it to an addon site such as Curseforge, and/or you could post it into the post-your-guides channel in the [https://discord.gg/kDXMHsV](discord). 
+You can upload it to an addon site such as Curseforge, and/or you could post it into the post-your-guides channel in the [discord](https://discord.gg/kDXMHsV). 
 
 For an example for how the zip file containing your guide should look like have a look at https://github.com/max-ri/Guidelime/blob/master/Guidelime_MyGuideExample/Guidelime_MyGuideExample.zip.
 
