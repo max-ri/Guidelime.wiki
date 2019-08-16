@@ -22,7 +22,7 @@ Guidelime.registerGuide([[
 
 If unclear you can look up the meaning of each of the codes in this file in the [instructions on how to write a guide](WriteAGuide). You can use \*asterisks\* for highlighting and \\\\ for linebreaks. The text 'My Guides' in the last line defines in which group your guide appears in the guides list. Use the same name for all of your guides.
 
-Next you need a toc-file (Table of Contents) in your addon directory. The name of the toc-file must always be identical to the name of the folder. So in this example it would be "Guidelime_MyGuide.toc". The toc-file contains information about your guide such as the title as it should appear in game, the author's i.e. your name, and a description. Also it has to contain a list of all the filenames of lua-files containing the parts of your addon.
+Next you need a toc-file (Table of Contents) in your addon directory. The name of the toc-file must always be identical to the name of the folder. So in this example it would be "Guidelime_MyGuide.toc". The toc-file contains information about your guide such as the title as it should appear in game, the author's i.e. your name, a description, and that Guidelime will be required as a dependency. Also it has to contain a list of all the filenames of lua-files containing the parts of your addon.
 
 It could look for example like this:
 
