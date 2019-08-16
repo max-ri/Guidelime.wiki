@@ -4,4 +4,6 @@ Welcome to the Guidelime wiki!
 [Complete explanations](WriteAGuide)\
 [Quick reference - "Cheatsheet"](WriteAGuide-CheatSheet)
 
+* [How do I publish a guide?](PublishAGuide)
+
 * [List of all available guides](GuideList)
