@@ -2,7 +2,7 @@
 
 ### Alliance
 
-- Hakurai - Cowcium *
+- [Hakurai - Cowcium](https://www.curseforge.com/wow/addons/guidelime_cowcium) *
   - **Level range**: 1-30  
   - **Guide author**: Hakurai
   - **Author of the Guidelime version**: Cowcium
