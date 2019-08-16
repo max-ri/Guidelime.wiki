@@ -33,7 +33,7 @@
   - **Description**: Speed runners whose videos helped make this guide possible include Varrak, Xrewz, Bornlesszero and Judgement so make sure to check them out.
   - **See also**: [sage-guide.netlify.com](https://sage-guide.netlify.com)
 
-- TUGs - The Ultimate (Leveling) Guides *
+- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) *
   - **Level range**: 1-60
   - **Author**: TUGs - The Unprofessional Gamer
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv)
