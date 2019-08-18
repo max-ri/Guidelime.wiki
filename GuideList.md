@@ -54,7 +54,7 @@
   - **Guide author**: Bustea
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
 
-- [Cauthon Luck](https://www.curseforge.com/wow/addons/guidelime_shiku) *
+- [Cauthon Luck](https://www.curseforge.com/wow/addons/guidelime_shiku) **
   - **Level range**: 1-10
   - **Guide author**: Cauthon Luck
   - **Author of the Guidelime version**: しくしく (Shikushiku)
