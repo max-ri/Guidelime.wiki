@@ -7,7 +7,7 @@
   - **Guide author**: Hakurai
   - **Author of the Guidelime version**: Cowcium
   - **Description**: based on [his video guide](https://www.youtube.com/playlist?list=PLiIDj0gsjp3Ci8YDgs12T83TWYvzQymHn)
-  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](www.twitch.tv/hakurai)
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](https://www.twitch.tv/hakurai)
 
 - [Hakurai - しくしく](https://www.curseforge.com/wow/addons/guidelime_shiku) *
   - **Level range**: 1-49
@@ -16,16 +16,16 @@
   - **Description**: another version of [his video guide](https://www.youtube.com/playlist?list=PLiIDj0gsjp3Ci8YDgs12T83TWYvzQymHn) 
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](www.twitch.tv/hakurai) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
 
-- Judgement *
+- Judgement 
   - **Level range**: 1-15
   - **Author**: Judgement
-  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Judgement](www.twitch.tv/judgement_classicwow)
+  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Judgement](https://www.twitch.tv/judgement_classicwow)
 
 - [MarkyMark](https://www.curseforge.com/wow/addons/guidelime_markymark) * 
   - **Level range**: 1-20
   - **Author**: MarkyMark
   - **Description**: best suited for a group of at least 2, if not 3+ 
-  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[MarkyMark](www.twitch.tv/darealmarkymark)
+  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[MarkyMark](https://www.twitch.tv/darealmarkymark)
 
 - [Sage Guide](https://sage-guide.netlify.com/lime.html) *
   - **Level range**: 1-60
@@ -38,12 +38,13 @@
   - **Author**: TUGs - The Unprofessional Gamer
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv)
 
-- Will Scarlett Ohara - Night Elf Hunter *
+- Will Scarlett Ohara - Night Elf Hunter **
    - **Level range**: 1-12
    - **Author**: Will Scarlett Ohara
    - **Description**: Night Elf Hunter guide for Classic Launch Mess<br>This guide includes skinning, bags management, cooking, Hunter quests and first aid.<br>It has been specially created for the Classic launch. It's a pretty straight forward guide so if you are a completely new player, you should use another guide.<br>Expect to be level 12 in about 3h30-4h with it. Some quests are very hard to do solo (in the furbolg's den for example) but at launch you'll find a lot a people to group with (quest items are shared).
 
 *: A demo of this guide is included with Guidelime.
+**: This guide is included with Guidelime. No separate download necessary.
 
 ### Horde
 
@@ -59,16 +60,17 @@
   - **Description**: Made from Cauthon Luck's Video Guide
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Cauthon Luck](www.twitch.tv/cauthonluck) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
 
-- Ettern *
+- Ettern **
   - **Level range**: 1-16
   - **Guide author**: Ettern
-  - **See also**: www.dreamstate.gg
+  - **See also**: https://www.dreamstate.gg
 
-- Sevenleaves *
+- Sevenleaves **
   - **Level range**: 1-12
   - **Guide author**: Sevenleaves
   - **Description**: Rogue Launch Route
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Sevenleaves ](https://twitch.tv/7Leaves)
 
 *: A demo of this guide is included with Guidelime.
+**: This guide is included with Guidelime. No separate download necessary.
 
