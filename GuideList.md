@@ -16,7 +16,7 @@
   - **Description**: another version of [his video guide](https://www.youtube.com/playlist?list=PLiIDj0gsjp3Ci8YDgs12T83TWYvzQymHn) 
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](www.twitch.tv/hakurai) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
 
-- Judgement 
+- Judgement (tba)
   - **Level range**: 1-15
   - **Author**: Judgement
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Judgement](https://www.twitch.tv/judgement_classicwow)
