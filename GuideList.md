@@ -44,6 +44,7 @@
    - **Description**: Night Elf Hunter guide for Classic Launch Mess<br>This guide includes skinning, bags management, cooking, Hunter quests and first aid.<br>It has been specially created for the Classic launch. It's a pretty straight forward guide so if you are a completely new player, you should use another guide.<br>Expect to be level 12 in about 3h30-4h with it. Some quests are very hard to do solo (in the furbolg's den for example) but at launch you'll find a lot a people to group with (quest items are shared).
 
 *: A demo of this guide is included with Guidelime.
+
 **: This guide is included with Guidelime. No separate download necessary.
 
 ### Horde
@@ -72,5 +73,6 @@
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Sevenleaves ](https://twitch.tv/7Leaves)
 
 *: A demo of this guide is included with Guidelime.
+
 **: This guide is included with Guidelime. No separate download necessary.
 
