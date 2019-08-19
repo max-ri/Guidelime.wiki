@@ -10,14 +10,14 @@
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](https://www.twitch.tv/hakurai)
 
 - [Hakurai - しくしく](https://www.curseforge.com/wow/addons/guidelime_shiku) *
-  - **Level range**: 1-49
+  - **Level range**: 1-60
   - **Guide author**: Hakurai
   - **Author of the Guidelime version**: しくしく (Shikushiku) 
   - **Description**: another version of [his video guide](https://www.youtube.com/playlist?list=PLiIDj0gsjp3Ci8YDgs12T83TWYvzQymHn) 
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](www.twitch.tv/hakurai) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
 
-- Judgement (tba)
-  - **Level range**: 1-15
+- [Judgement](https://www.curseforge.com/wow/addons/guidelime_judgementalliance1-60) *
+  - **Level range**: 1-60
   - **Author**: Judgement
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Judgement](https://www.twitch.tv/judgement_classicwow)
 
@@ -50,7 +50,7 @@
 ### Horde
 
 - [Bustea's Tauren](https://www.curseforge.com/wow/addons/guidelime_busteas-12-60-tauren)
-  - **Level range**: 12-21
+  - **Level range**: 12-31
   - **Guide author**: Bustea
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
 
