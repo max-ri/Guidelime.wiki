@@ -14,7 +14,7 @@
   - **Guide author**: Hakurai
   - **Author of the Guidelime version**: しくしく (Shikushiku) 
   - **Description**: another version of [his video guide](https://www.youtube.com/playlist?list=PLiIDj0gsjp3Ci8YDgs12T83TWYvzQymHn) 
-  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](www.twitch.tv/hakurai) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](https://www.twitch.tv/hakurai) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
 
 - [Judgement](https://www.curseforge.com/wow/addons/guidelime_judgementalliance1-60) *
   - **Level range**: 1-60
@@ -59,12 +59,17 @@
   - **Guide author**: Cauthon Luck
   - **Author of the Guidelime version**: しくしく (Shikushiku)
   - **Description**: Made from Cauthon Luck's Video Guide
-  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Cauthon Luck](www.twitch.tv/cauthonluck) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
+  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Cauthon Luck](https://www.twitch.tv/cauthonluck) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
 
 - Ettern **
   - **Level range**: 1-16
   - **Guide author**: Ettern
   - **See also**: https://www.dreamstate.gg
+
+- [Ouiwee](https://www.curseforge.com/wow/addons/guidelime_ouiwee)
+  - **Level range**: 1-30
+  - **Guide author**: Ouiwee
+  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Ouiwee](https://www.twitch.tv/Fishfinnatic)
 
 - Sevenleaves **
   - **Level range**: 1-12
