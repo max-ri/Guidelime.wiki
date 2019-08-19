@@ -19,7 +19,7 @@
 - [Judgement](https://www.curseforge.com/wow/addons/guidelime_judgementalliance1-60) *
   - **Level range**: 1-60
   - **Author**: Judgement
-  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Judgement](https://www.twitch.tv/judgement_classicwow)
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Judgement](https://www.youtube.com/channel/UCjk6L4aU7V3ikLIc0Yp4BAA) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Judgement](https://www.twitch.tv/judgement_classicwow)
 
 - [MarkyMark](https://www.curseforge.com/wow/addons/guidelime_markymark) * 
   - **Level range**: 1-20
