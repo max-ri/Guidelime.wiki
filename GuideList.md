@@ -22,7 +22,7 @@
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Judgement](https://www.youtube.com/channel/UCjk6L4aU7V3ikLIc0Yp4BAA) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Judgement](https://www.twitch.tv/judgement_classicwow)
 
 - [MarkyMark](https://www.curseforge.com/wow/addons/guidelime_markymark) * 
-  - **Level range**: 1-20
+  - **Level range**: 1-34
   - **Author**: MarkyMark
   - **Description**: best suited for a group of at least 2, if not 3+ 
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[MarkyMark](https://www.twitch.tv/darealmarkymark)
@@ -50,7 +50,7 @@
 ### Horde
 
 - [Bustea's Tauren](https://www.curseforge.com/wow/addons/guidelime_busteas-12-60-tauren)
-  - **Level range**: 12-31
+  - **Level range**: 12-41
   - **Guide author**: Bustea
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
 
