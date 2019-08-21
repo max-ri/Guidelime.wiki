@@ -32,7 +32,7 @@
   - **Description**: best suited for a group of at least 2, if not 3+ 
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[MarkyMark](https://www.twitch.tv/darealmarkymark)
 
-- [Sage Guide](https://sage-guide.netlify.com/lime.html) *
+- [Sage Guide](https://www.curseforge.com/wow/addons/guidelime_Sage) *
   - **Level range**: 1-60
   - **Author**: Sage
   - **Description**: Speed runners whose videos helped make this guide possible include Varrak, Xrewz, Bornlesszero and Judgement so make sure to check them out.
