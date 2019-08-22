@@ -55,7 +55,7 @@
 ### Horde
 
 - [Bustea](https://www.curseforge.com/wow/addons/guidelime_busteas-12-60-tauren)
-  - **Level range**: 12-41
+  - **Level range**: 12-45
   - **Guide author**: Bustea
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
 
@@ -72,7 +72,7 @@
   - **See also**: https://www.dreamstate.gg
 
 - [Ouiwee](https://www.curseforge.com/wow/addons/guidelime_ouiwee)
-  - **Level range**: 1-30
+  - **Level range**: 1-40
   - **Guide author**: Ouiwee
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Ouiwee](https://www.twitch.tv/Fishfinnatic)
 
