@@ -99,13 +99,13 @@ After the level/points you can optionally specify a text to be shown. If no text
 
 Examples:
 
-`Kill trolls in the area for [QC182 The Troll Cave][O] until you are level [XP4]`
+`Kill trolls in the area for [QC182 The Troll Cave][O] until you are level [XP4]` (This will be shown as _until your are level 4_)
 
-`Grind until [XP18]`
+`Grind until [XP18]` (Shown as _Grind until 18_)
 
-`You should be [XP8.5 half way to 9] now`
+`You should be [XP8.5 half way to 9] now` (Shown as _You should be half way to 9 now_)
 
-`You should be about [XP6-500 500 to 6] now`
+`You should be about [XP6-500 500 to 6] now` (Shown as _You should be about 500 to 6 now_)
 
 ### Steps describing means of traveling
 
