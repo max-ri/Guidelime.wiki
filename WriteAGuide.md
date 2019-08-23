@@ -95,7 +95,7 @@ At certain points the player might be required to have obtained a certain level 
 
 First specify the level the player has to have reached. This can be a fractional number in order to specify the fraction of the next level the player needs to have reached already. Alternatively to a fractional number you can also specify that the player should have obtained a certain amount of experience points towards the next level by writing `(level)+(amount of points)` or that the player should be missing at most a certain amount of experience points until reaching the specified level by writing `(level)-(amount of points)`
 
-After the level you can optionally specify a text to be shown. If no text is specified the level is shown as it is entered.
+After the level/points you can optionally specify a text to be shown. If no text is specified the level/points will be shown as entered.
 
 Examples:
 
