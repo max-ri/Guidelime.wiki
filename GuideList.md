@@ -71,6 +71,13 @@
   - **Guide author**: Ettern
   - **See also**: https://www.dreamstate.gg
 
+- [Hakurai Dungeon Grind](https://www.curseforge.com/wow/addons/guidelime_dungeongrind)
+  - **Level range**: 11-60
+  - **Guide author**: Hakurai
+  - **Author of the Guidelime version**: Bater
+  - **Description**: This is Hakurais Dungeon grind on Guidelime. Works best with PDF version of Hakurai Dungeon grind to know how to grind Dungeons. Make sure to support Hakurai for all of his hard work.
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](https://www.twitch.tv/hakurai) 
+
 - [Ouiwee](https://www.curseforge.com/wow/addons/guidelime_ouiwee)
   - **Level range**: 1-40
   - **Guide author**: Ouiwee
