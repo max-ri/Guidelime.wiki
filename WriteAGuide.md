@@ -169,7 +169,7 @@ Examples:
 
 `Kill troggs along your way for [QC170 A New Threat][O]` (You do not have to kill all of the troggs for your quest just kill some while you are on your way to the next step. Therefore the next step will be active immediately when you reach this step.)
 
-`Kill trolls in the area for [QC182 The Troll Cave][O] until you are level [XP4]` (Note that here only killing the trolls is optional. Reaching level 4 is not. Therefore this step will be completed only once level 4 is reached even when not all trolls are killed.)
+`Kill trolls in the area for [QC182 The Troll Cave][O] until you are level [XP4]` (Note that here only killing the trolls is optional. Reaching level 4 is not. Therefore this step will be completed as soon as level 4 is reached even when not all trolls are killed.)
 
 `Grind up to the Dam[G46.05,13.61][OC]`
 
