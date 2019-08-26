@@ -53,7 +53,7 @@
 ### Horde
 
 - [Bustea](https://www.curseforge.com/wow/addons/guidelime_busteas-12-60-tauren)
-  - **Level range**: 12-45
+  - **Level range**: 12-58
   - **Guide author**: Bustea
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
 
