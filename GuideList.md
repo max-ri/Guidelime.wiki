@@ -32,6 +32,12 @@
   - **Description**: best suited for a group of at least 2, if not 3+ 
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[MarkyMark](https://www.twitch.tv/darealmarkymark)
 
+- [Poww](https://www.curseforge.com/wow/addons/guidelime_poww) *
+  - **Level range**: 1-60
+  - **Author**: Poww
+  - **Description**: My guide is optimized for leveling and it is helping the average player through the quests. Sometimes they send you to the other side of the world, thats where routing becomes super important. I have alot of experience from private servers and retail vanilla. I have been raiding for the highest level on servers like Emerald Dream (Feenix) and Nighthaven (Elysium-project).
+  - **See also**: ![](https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico)[Poww](https://discord.gg/Wp28FVF) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Poww](https://www.twitch.tv/powwstreams)
+
 - [Sage Guide](https://www.curseforge.com/wow/addons/guidelime_Sage) *
   - **Level range**: 1-60
   - **Author**: Sage
@@ -53,7 +59,7 @@
 ### Horde
 
 - [Bustea](https://www.curseforge.com/wow/addons/guidelime_busteas-12-60-tauren)
-  - **Level range**: 12-58
+  - **Level range**: 1-58
   - **Guide author**: Bustea
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
 
@@ -64,8 +70,8 @@
   - **Description**: Made from Cauthon Luck's Video Guide
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Cauthon Luck](https://www.twitch.tv/cauthonluck) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
 
-- Ettern tba *
-  - **Level range**: 1-16
+- [Ettern](https://www.curseforge.com/wow/addons/guidelime_ettern) *
+  - **Level range**: 1-42
   - **Guide author**: Ettern
   - **See also**: https://www.dreamstate.gg
 
