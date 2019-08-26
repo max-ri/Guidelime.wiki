@@ -83,7 +83,7 @@
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](https://www.twitch.tv/hakurai) 
 
 - [Ouiwee](https://www.curseforge.com/wow/addons/guidelime_ouiwee)
-  - **Level range**: 1-40
+  - **Level range**: 1-45
   - **Guide author**: Ouiwee
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Ouiwee](https://www.twitch.tv/Fishfinnatic)
 
