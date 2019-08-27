@@ -68,12 +68,19 @@
   - **Guide author**: Cauthon Luck
   - **Author of the Guidelime version**: しくしく (Shikushiku)
   - **Description**: Made from Cauthon Luck's Video Guide
-  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Cauthon Luck](https://www.twitch.tv/cauthonluck) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[CauthonLuck](https://youtube.com/SpacedNeedle) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Cauthon Luck](https://www.twitch.tv/cauthonluck) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
 
 - [Ettern](https://www.curseforge.com/wow/addons/guidelime_ettern) *
   - **Level range**: 1-42
   - **Guide author**: Ettern
   - **See also**: https://www.dreamstate.gg
+
+- [Freezy3](https://www.curseforge.com/wow/addons/guidelime_freezy3s-classic-wow-horde-leveling)
+  - **Level range**: 1-44
+  - **Guide author**: Cauthon Luck & Freezy3
+  - **Author of the Guidelime version**: Freezy3
+  - **Description**: Firstly this guide was created, routed and prepared initially by CauthonLuck.<br>One thing to note is at 14 and onward the routing for class training becomes a lot less accurate as people and specs level at difference paces and things change.<br>So best practice is to find good times to go train class skills and professions. This guide also skips all dungeon quests but by all means feel free to go around, pick up dungeon quests and run them. In the end it's all about having the most amount of fun possible.
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[CauthonLuck](https://youtube.com/SpacedNeedle) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[CauthonLuck](https://twitch.tv/CauthonLuck) 
 
 - [Hakurai Dungeon Grind](https://www.curseforge.com/wow/addons/guidelime_dungeongrind)
   - **Level range**: 11-60
