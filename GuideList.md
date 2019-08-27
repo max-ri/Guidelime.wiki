@@ -36,7 +36,7 @@
   - **Level range**: 1-60
   - **Author**: Poww
   - **Description**: My guide is optimized for leveling and it is helping the average player through the quests. Sometimes they send you to the other side of the world, thats where routing becomes super important. I have alot of experience from private servers and retail vanilla. I have been raiding for the highest level on servers like Emerald Dream (Feenix) and Nighthaven (Elysium-project).
-  - **See also**: ![](https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico)[Poww](https://discord.gg/Wp28FVF) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Poww](https://www.twitch.tv/powwstreams)
+  - **See also**: <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [Poww](https://discord.gg/Wp28FVF) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Poww](https://www.twitch.tv/powwstreams)
 
 - [Sage Guide](https://www.curseforge.com/wow/addons/guidelime_Sage) *
   - **Level range**: 1-60
@@ -47,7 +47,12 @@
 - [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) *
   - **Level range**: 1-60
   - **Author**: TUGs - The Unprofessional Gamer
-  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv)
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
+
+- [TUGs - 5man Dungeon Leveling](https://www.curseforge.com/wow/addons/guidelime-5man-dungeon-leveling)
+  - **Level range**: 1-60
+  - **Author**: TUGs - The Unprofessional Gamer
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
 
 - [Will Scarlett Ohara Night Elf Hunter](https://www.curseforge.com/wow/addons/guidelime_willscarlettohara-night-elf-hunter) *
    - **Level range**: 1-12
