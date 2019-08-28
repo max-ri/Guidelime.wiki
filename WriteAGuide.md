@@ -73,13 +73,13 @@ Some examples:
 
 Here you can specify coordinates the player should go to. Coordinates of upcoming steps will be shown on the map and minimap. Whenever a step becomes active an arrow will appear pointing towards the specified coordinates. When the player reaches the coordinates the arrrow will disappear. 
 
-Coordinates are specified by their x and y value separated by a comma optionally followed by the respective's zone name (English names only). If the zone name is omitted coordinates are assumed to be in the same zone as previous coordinates. For the first pair of coordinates the zone name must not be omitted. As another optional value a radius can be specified after the y value separated by a comma. This defines how close the player must go towards the coordinates in order to mark the step as completed and the arrow to disappear. If no radius is specified the default radius is 0.3.
+Coordinates are specified by their x and y value separated by a comma optionally followed by the respective's zone name (English names only). If the zone name is omitted coordinates are assumed to be in the same zone as previous coordinates. For the first pair of coordinates the zone name must not be omitted. As another optional value a radius in yards can be specified after the y value separated by a comma. This defines how close the player must go towards the coordinates in order to mark the step as completed and the arrow to disappear. If no radius is specified the default radius is 10.
 
 Examples: 
 
 `[G 29.93,71.2 Dun Morogh]`
 
-`[G 30,70,5 Dun Morogh]` (Increased radius, meaning the player will only have to be in the general area.)
+`[G 30,70,100 Dun Morogh]` (Increased radius, meaning the player will only have to be in the general area.)
 
 #### `L` Location
 
