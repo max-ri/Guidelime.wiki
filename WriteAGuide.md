@@ -135,6 +135,8 @@ Example : `Set hearth in [S Goldshire]`
 
 When the name of flight point is specified within the code the corresponding flight will be selected automatically. The flight point can be specified by the zone's name for when there is just one flight point for the player's faction in that zone. Otherwise the name of the place where the flight point is located must be names. Names can be localized.
 
+When no flight point is specified the step is completed as soon as the player takes any flight.
+
 Example: `Fly to [F Thelsamar]`
 
 #### `P` Get a new flight point
