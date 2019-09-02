@@ -41,6 +41,14 @@ Here you can set what players will be seeing your guide in the guides list. You 
 
 Example: `[GA Dwarf,Gnome]`
 
+#### `GL` Disable automatic generation of additional locations
+
+Type `[GL off]` at any place in your guide in order to disable the generation of additional locations (see `L` below) for quest completion steps `[QC]`. Per default the addon will try to generate automatic additional locations  for spawn locations for quest mobs (sword icon) and mobs dropping quest items (bag icon) and also locations of clickable quest game objects (gear icon). If you want more control over the placement of these icons you can disable the automatic generation. But keep in mind that automatic placement of additional locations is disabled for a quest step automatically whenever one or more additional locations are added to the same line using the `L`-code. Therefore if you only want to place the additional markers manually for single quests while keeping the automatic ones for all other quests you will not want to use `GL off`. Use this only when you want to disable automatically placed additional locations for your whole guide.
+
+#### `GG` Disable automatic generation of waypoint locations
+
+Type `[GG off]` at any place in your guide in order to disable the generation of waypoint locations (see `G` below) for quest steps `[Q]` and flight steps `F` and `P`. Per default the addon will try to generate automatic waypoint locations  for all quest steps and also for flight steps (nearest flight point for `F`and specified flight point for `P`). If you want more control over the placement of the waypoints. But keep in mind that automatic placement of waypoints is disabled  automatically whenever one or more waypoint locations are added to the same line using the `G`-code. Therefore if you only want to place the waypoints manually for single steps while keeping the automatic ones for all others you will not want to use `GG off`. Use this only when you want to disable automatically placed additional locations for your whole guide. (Since automatic waypoint locations are usually accurate using `GG off` is not recommended for any guide. It merely exists in order to complement `GL off`.)
+
 ### Codes for steps with automatic completion detection
 
 For all of these codes a small icon will be displayed. It will be replaced with a check mark once completion has been detected. When all steps on one line are completed the checkbox for this line will be checked and the line will disappear.
@@ -71,7 +79,7 @@ Some examples:
 
 #### `G` Go to
 
-Here you can specify coordinates the player should go to. Coordinates of upcoming steps will be shown on the map and minimap. Whenever a step becomes active an arrow will appear pointing towards the specified coordinates. When the player reaches the coordinates the arrrow will disappear. 
+Here you can specify waypoint coordinates the player should go to. Coordinates of upcoming steps will be shown on the map and minimap. Whenever a step becomes active an arrow will appear pointing towards the specified coordinates. When the player reaches the coordinates the arrrow will disappear. 
 
 Coordinates are specified by their x and y value separated by a comma optionally followed by the respective's zone name (English names only). If the zone name is omitted coordinates are assumed to be in the same zone as previous coordinates. For the first pair of coordinates the zone name must not be omitted. As another optional value a radius in yards can be specified after the y value separated by a comma. This defines how close the player must go towards the coordinates in order to mark the step as completed and the arrow to disappear. If no radius is specified the default radius is 10.
 
@@ -83,7 +91,7 @@ Examples:
 
 #### `L` Location
 
-You can specify coordinates as well where the player does not necessarily need to go to. These coordinates will also be shown on the map and minimap but no arrow will appear. This can for instance be used for marking several possible spawn points on the map.
+You can specify additional coordinates as well where the player does not necessarily need to go to. These coordinates will also be shown on the map and minimap but no arrow will appear. This can for instance be used for marking several possible spawn points on the map.
 
 As with `G` coordinates are specified by their x and y value separated by a comma optionally followed by the respective's zone name (English names only). If the zone name is omitted coordinates are assumed to be in the same zone as previous coordinates. For the first pair of coordinates the zone name must not be omitted. 
 
@@ -107,19 +115,35 @@ Examples:
 
 `You should be about [XP6-500 500 to 6] now` (Shown as _You should be about 500 to 6 now_)
 
-### Steps describing means of traveling
+### Codes for steps with semi automatic completion detection
 
-Steps which only tell the player how to get to the place where he needs to go next do not need to be checked off manually. Instead they will complete itself automatically whenever the next step is completed, since this will mean the player has reached the correct spot (by the way described or any other). If you want to describe how to reach the next step without using one of these codes (e.g. suicide / using unstuck / etc.) you can also achieve the same behavior by adding `[OC]` to your step (for a description see `O` below).
+The next set of steps will also be completed automatically while you play a guide but unlike the previous steps progress on these steps is not detected retroactively. This means that when you load a new guide (or reset the current guide) you might have to mark these as completed manually.
 
 #### `H` Use hearthstone
 
+Using the hearthstone will always complete an active `[H]`-code even when the hearthstone was not set to the correct location. Currently no check for the specified hearth location is implemented.
+
 Example: `Hearth to [H Thelsamar]`
+
+#### `S` Set hearthstone
+
+Setting the hearthstone will always complete an active `[S]`-code even when the hearthstone was not set to the correct location. Currently no check for the specified hearth location is implemented.
+
+Example : `Set hearth in [S Goldshire]`
 
 #### `F` Take a flight
 
-Selecting the right flight from the map is a planned feature of the addon. If you use below syntax with specifying the exact name of the flight location, automation will be available in your guide as soon as this will be implemented.
+When the name of flight point is specified within the code the corresponding flight will be selected automatically. The flight point can be specified by the zone's name for when there is just one flight point for the player's faction in that zone. Otherwise the name of the place where the flight point is located must be names. Names can be localized.
 
 Example: `Fly to [F Thelsamar]`
+
+#### `P` Get a new flight point
+
+Getting a new flight point will always complete an active `[P]`-code even when the player activated a different flight point than specified. Currently no check for the specified hearth location is implemented. Also when the player takes a flight an active `[P]`-code will also be completed as it is assumed that the player then already had the flight point activated beforehand.
+
+The specified flight point is used for obtaining automatic coordinates for this step (when these were not deactived using `[GG off]`)
+
+Example: `Activate the flight point in [P Thelsamar]`
 
 ### Other codes for steps without automatic completion detection
 
@@ -128,16 +152,6 @@ All of the following steps do not (yet) have automatic detection built in. The p
 #### `T` Visit trainer
 
 Example: `[T]Get new skills at your trainer`
-
-#### `S` Set hearthstone
-
-Example : `Set hearth in [S Goldshire]`
-
-#### `P` Get a new flight point
-
-Detection of whether the player has activated a flight path is not (yet) built in. This might or might not be added at a later time.
-
-Example: `Activate the flight point in [P Thelsamar]`
 
 #### `V` Vendor / `R` Repair
 
