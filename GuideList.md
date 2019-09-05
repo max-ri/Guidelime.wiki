@@ -94,6 +94,13 @@
   - **Description**: This is Hakurais Dungeon grind on Guidelime. Works best with PDF version of Hakurai Dungeon grind to know how to grind Dungeons. Make sure to support Hakurai for all of his hard work.
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](https://www.twitch.tv/hakurai) 
 
+- [Macey](https://www.curseforge.com/wow/addons/guidelime_maceys-1-60-horde-level-guide/)
+  - **Level range**: 1-20
+  - **Guide author**: guild Onslaught
+  - **Author of the Guidelime version**: Macey
+  - **Description**: This guide has been designed to have minimal grinding and fun questing experience
+  - **See also**: [ONSLAUGHT](http://onslaught-wow.com/)
+
 - [Ouiwee](https://www.curseforge.com/wow/addons/guidelime_ouiwee) *
   - **Level range**: 1-45
   - **Guide author**: Ouiwee
