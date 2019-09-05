@@ -106,13 +106,12 @@
   - **Guide author**: Ouiwee
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Ouiwee](https://www.twitch.tv/Fishfinnatic)
 
-<!--
-  - [Sevenleaves+Tactics](https://github.com/SevenleavesWoW/Sevenleaves-Leveling-Route) *
+- [Sevenleaves+Tactics](https://github.com/SevenleavesWoW/Sevenleaves-Leveling-Route) *
   - **Level range**: 1-60
   - **Guide author**: Tactics
   - **Authors of the Guidelime version**: Sevenleaves and Aceofluck
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Sevenleaves ](https://twitch.tv/7Leaves) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Tactics](https://twitch.tv/tactics_lol) ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Tactics](https://www.youtube.com/channel/UCAjxOXUfENv468z7O5KLB6w)
--->
+
 
 *: A demo of this guide is included with Guidelime.
 
