@@ -5,6 +5,7 @@
 - [ahmp](https://www.curseforge.com/wow/addons/guidelime_ahmp) *
   - **Level range**: 1-60
   - **Author**: ahmp
+  - **Description**: This guide was used by Ahmp live on stream when he leveled to 60 in less than 4 days /played.
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[ahmp](https://www.twitch.tv/ahmpy)
 
 - [Hakurai - Cowcium](https://www.curseforge.com/wow/addons/guidelime_cowcium)
