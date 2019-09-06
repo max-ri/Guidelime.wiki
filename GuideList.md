@@ -96,7 +96,7 @@
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](https://www.twitch.tv/hakurai) 
 
 - [Macey](https://www.curseforge.com/wow/addons/guidelime_maceys-1-60-horde-level-guide/)
-  - **Level range**: 1-20 (20-60 coming soon)
+  - **Level range**: 1-60
   - **Guide author**: guild Onslaught
   - **Author of the Guidelime version**: Macey
   - **Description**: This guide has been designed to have minimal grinding and fun questing experience
