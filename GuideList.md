@@ -5,7 +5,7 @@
 - [ahmp](https://www.curseforge.com/wow/addons/guidelime_ahmp) *
   - **Level range**: 1-60
   - **Author**: ahmp
-  - **Description**: This guide was used by Ahmp live on stream when he leveled to 60 in less than 4 days /played.
+  - **Description**: This guide was used by Ahmp live on stream when he leveled to 60 in less than 4 days /played. This guide (and MarkyMark's) were used by members of the guild <Grizzly> helping them in beating Ragnaros NA 2nd. Grats!
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[ahmp](https://www.twitch.tv/ahmpy)
 
 - [Hakurai - Cowcium](https://www.curseforge.com/wow/addons/guidelime_cowcium)
@@ -30,7 +30,7 @@
 - [MarkyMark](https://www.curseforge.com/wow/addons/guidelime_markymark) * 
   - **Level range**: 1-60
   - **Author**: MarkyMark
-  - **Description**: best suited for a group of at least 2, if not 3+ 
+  - **Description**: Best suited for a group of at least 2, if not 3+. This guide (and Ahmp's) were used by members of the guild <Grizzly> helping them in beating Ragnaros NA 2nd. Grats!
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[MarkyMark](https://www.twitch.tv/darealmarkymark)
 
 - [Poww](https://www.curseforge.com/wow/addons/guidelime_poww)
@@ -65,7 +65,7 @@
 ### Horde
 
 - [Bustea](https://www.curseforge.com/wow/addons/guidelime_busteas-12-60-tauren)
-  - **Level range**: 1-58
+  - **Level range**: 1-60
   - **Guide author**: Bustea
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
 
