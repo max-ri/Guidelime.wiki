@@ -30,7 +30,7 @@ Type `/lime` or go to Interface Options, AddOns, Guidelime, Options and click on
 
 This might be due to an error. In earlier versions there were bugs that might be causing these issues on certain quests. Please do redownload the addon from curseforge or using the twitch client. You do not have to restart the game and will not have to go through the queue. Just redownload the addon and enter `/reload`.
 
-If you are sure you are running the current version do the following: type `/console scriptErrors 1` (alternatively you can install the addon Bugsack). This will let you see the error message that occured. Head over to #bug-report, check whether the same thing has been reported, and if not post your error message along with a short description about what happened there. Please also post which guide you were using. Your help in improving the addon and reducing the number of bugs would be greatly appreciated!
+If you are sure you are running the current version do the following: type `/console scriptErrors 1` (alternatively you can install the addon Bugsack). This will let you see the error message that occured. Head over to #bug-report on our <a href='https://discord.gg/kDXMHsV'>Discord</a>, check whether the same thing has been reported, and if not post your error message along with a short description about what happened there. Please also post which guide you were using. Your help in improving the addon and reducing the number of bugs would be greatly appreciated!
 
 #### Is there a way to make a hotkey so you don't have to click the boxes manually?
 
