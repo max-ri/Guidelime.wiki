@@ -64,7 +64,7 @@
 
 ### Horde
 
-- [Bustea](https://www.curseforge.com/wow/addons/guidelime_busteas-12-60-tauren)
+- [Bustea](https://www.curseforge.com/wow/addons/guidelime-busteas-1-60-leveling)
   - **Level range**: 1-60
   - **Guide author**: Bustea
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
@@ -101,6 +101,11 @@
   - **Author of the Guidelime version**: Macey
   - **Description**: This guide has been designed to have minimal grinding and fun questing experience
   - **See also**: [ONSLAUGHT](http://onslaught-wow.com/)
+
+- [Olo](https://www.curseforge.com/wow/addons/guidelime_olo-1-60-undead-mage)
+  - **Level range**: 1-60
+  - **Guide author**: Olo
+  - **Description**: 1-12 is largely based on Est's route, rest is based on Tactics route but with a lot of changes and adjustments made by myself to help with mages.
 
 - [Ouiwee](https://www.curseforge.com/wow/addons/guidelime_ouiwee) *
   - **Level range**: 1-45
