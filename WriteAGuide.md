@@ -81,7 +81,7 @@ Some examples:
 
 Here you can specify waypoint coordinates the player should go to. Coordinates of upcoming steps will be shown on the map and minimap. Whenever a step becomes active an arrow will appear pointing towards the specified coordinates. When the player reaches the coordinates the arrrow will disappear. 
 
-Coordinates are specified by their x and y value separated by a comma optionally followed by the respective's zone name (English names only). If the zone name is omitted coordinates are assumed to be in the same zone as previous coordinates. For the first pair of coordinates the zone name must not be omitted. As another optional value a radius in yards can be specified after the y value separated by a comma. This defines how close the player must go towards the coordinates in order to mark the step as completed and the arrow to disappear. If no radius is specified the default radius is 10.
+Coordinates are specified by their x and y value separated by a comma optionally followed by the respective's zone name (English names only). If the zone name is omitted coordinates are assumed to be in the same zone as previous coordinates (respectively the zone of the last quest step where the quest was categorized under a zone). For the first pair of coordinates the zone name must not be omitted. As another optional value a radius in yards can be specified after the y value separated by a comma. This defines how close the player must go towards the coordinates in order to mark the step as completed and the arrow to disappear. If no radius is specified the default radius is 10.
 
 Examples: 
 
@@ -93,7 +93,7 @@ Examples:
 
 You can specify additional coordinates as well where the player does not necessarily need to go to. These coordinates will also be shown on the map and minimap but no arrow will appear. This can for instance be used for marking several possible spawn points on the map.
 
-As with `G` coordinates are specified by their x and y value separated by a comma optionally followed by the respective's zone name (English names only). If the zone name is omitted coordinates are assumed to be in the same zone as previous coordinates. For the first pair of coordinates the zone name must not be omitted. 
+As with `G` coordinates are specified by their x and y value separated by a comma optionally followed by the respective's zone name (English names only). If the zone name is omitted coordinates are assumed to be in the same zone as previous coordinates (respectively the zone of the last quest step where the quest was categorized under a zone). For the first pair of coordinates the zone name must not be omitted. 
 
 Example: `[L 29.93,71.2 Dun Morogh]`
 
