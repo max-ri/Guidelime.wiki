@@ -5,7 +5,7 @@ Guides are written as simple text files where each line describes one step of th
 This page contains complete explanations containg all possible features. In order to get a quick overview you can also take a look at the [Cheatsheet](WriteAGuide-CheatSheet).
 
 The follwing can be used for formatting text:
-- "\\" will be replaced with a line break. This allows to have multiple lines of text for one step without each having their checkbox as well as having more than one line of text for the guide's details.
+- "\\\\" will be replaced with a line break. This allows to have multiple lines of text for one step without each having their checkbox as well as having more than one line of text for the guide's details.
 - Putting text in \*asterisks\* will make it appear in a different color.
 - If there is a link in your text (http://... / www...) it will be clickable. While due to technical limitations clicking won't open a browser window, at least the link can be copied.
 
