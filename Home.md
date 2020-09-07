@@ -6,6 +6,6 @@ Welcome to the Guidelime wiki!
 
 * [How do I publish a guide?](PublishAGuide)
 
-* [List of all available guides](GuideList)
+* [List of available guides](GuideList)
 
 * [Frequently Asked Questions](FAQ)
