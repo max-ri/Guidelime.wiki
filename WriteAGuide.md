@@ -116,6 +116,24 @@ Examples:
 
 `You should be about [XP6-500 500 to 6] now` (Shown as _You should be about 500 to 6 now_)
 
+#### `CI` Collect Item 
+
+_(added in addon version 1.045)_
+
+This can be used to track specific items, for instance, if you want to make sure to have 15 silk cloth before starting Searing Gorge, which is used later on for a quest that you don't have at the moment you start the guide.
+
+You need to specify the id of the item to be tracked.  (You can find the id by looking at the url of the page of the item in any database website; e.g. for silk cloth this would be 4306.) 
+
+This has to be followed by the amount needed separated by a comma.
+
+Finally you can specifiy the text shown for the step. Following the syntax for quests, if omitted the localized name is filled in automatically (e.g. `[CI4306,15]`) and putting `-` will only show the icon and omit the item name entirely (e.g. `[CI4306,15-]`).
+
+Some examples:
+
+`Make sure you have 15 [CI4306,15] on your bags before heading to Searing Gorge`
+
+`Loot 6 [CI11515,6 Corrupted Soul Shards]`
+
 ### Codes for steps with semi automatic completion detection
 
 The next set of steps will also be completed automatically while you play a guide but unlike the previous steps progress on these steps is not detected retroactively. This means that when you load a new guide (or reset the current guide) you might have to mark these as completed manually.
