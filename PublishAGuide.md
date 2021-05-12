@@ -30,7 +30,7 @@ It could look for example like this:
 ## Title: Guidelime_MyGuide
 ## Author: Me
 ## Version: 0.001-Beta
-## Interface: 11302
+## Interface: 20501
 ## Dependencies: Guidelime
 ## Notes: My own guide for Guidelime
 
