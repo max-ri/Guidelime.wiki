@@ -22,7 +22,7 @@
 
 * Vendor/Repair: `You can [V]sell vendor loot and resupply and [R]repair here`
 
-Latest additions (added in 1.045 and 2.001 respectively):
+Latest additions _(added in addon versions 1.045 and 2.001 respectively)_:
 
 * Collect item: `Loot 6 [CI11515,6 Corrupted Soul Shards]`
 
