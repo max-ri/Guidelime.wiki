@@ -144,7 +144,7 @@ Some examples:
 
 `Loot 6 [CI11515,6 Corrupted Soul Shards]`
 
-#### 'REP' Gain reputation
+#### `REP` Gain reputation
 
 _(added in addon version 2.001)_
 
