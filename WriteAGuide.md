@@ -32,15 +32,25 @@ Example: `[D My personal guide to the *gnome/dwarf* starting zone \\https://gith
 
 Whenever this is set and a player finishes your guide the user can proceed with the guide named here with only one click. So if you are writing a series of guides this should be used to connect one guide of the series with the next.
 
-If a guide contains multiple `NX` codes, different routes are offered as alternatives. A link to each guide is presented.
+Only guides selectable by the current player are listed as a possible choice. See the description of [`GA`](#ga-faction--races--classes--reputation-this-guide-applies-to) below.
+
+If a guide contains multiple `NX` codes for selectable guides, different routes are offered as alternatives. A link to each guide is presented.
 
 Example: `[NX 6-12 Dun Morogh]`
 
-#### `GA` Faction / races / classes this guide applies to
+#### `GA` Faction / races / classes / reputation this guide applies to
 
-Here you can set what players will be seeing your guide in the guides list. You can put any combination of a faction, races, or classes here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For guides for the starting zones you would put the respective races here. Later guides would only specify the faction. Maybe you are writing a guide only for a specific class? (Maybe for one of the lengthy class quest chains?) You can then put that class here and only players of that class will be able to see and select this guide.
+_(support for reputations added in addon version 2.001)_
 
-Example: `[GA Dwarf,Gnome]`
+Here you can set what players will be seeing your guide in the guides list. You can put any combination of a faction, races, classes, or reputations here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For guides for the starting zones you would put the respective races here. Later guides would only specify the faction. Maybe you are writing a guide only for a specific class? (Maybe for one of the lengthy class quest chains?) You can then put that class here and only players of that class will be able to see and select this guide.
+
+When a reputation name is given, the guide is only selectable when the player has reached a certain reputation with the given faction. (An example could be having two separate guides for a zone such as Shadowmoon Valley for players who chose Aldor vs Scryers.) The reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = neutral). The number can be prepended with a '<' to specify that the value should be below the given value. If no value is specified the default is 3000 which means the player has to have a friendly standing. For the details on specifying reputations see the description of [`REP`](#rep-gain-reputation) below.
+
+Examples: 
+
+`[GA Dwarf,Gnome]`
+
+`[GA Aldor]`
 
 #### `GL` Disable automatic generation of additional locations
 
@@ -134,6 +144,26 @@ Some examples:
 
 `Loot 6 [CI11515,6 Corrupted Soul Shards]`
 
+#### 'REP' Gain reputation
+
+_(added in addon version 2.001)_
+
+This step gets completed automatically as soon as the player reaches a certain amount of reputation points with a given faction.
+
+You have to specify the name of a faction. Names are case-insensitive and can contain spaces (use English names). You can leave out the leading 'The' and apostrophes. For a list of possible faction names see e.g. [https://wowpedia.fandom.com/wiki/FactionID](https://wowpedia.fandom.com/wiki/FactionID).
+
+The reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = neutral). The number can be prepended with a '<' to specify that the value should be below the given value. If no value is specified the default is 3000 which means the player has to have a Friendly standing.
+
+The value you have to specify here is the total number of points the player has increased or decreased from Neutral reputation. A Friendly standing is achieved at 3000 points, Honored at 9000 (3000 for Friendly plus an additional 6000), Revered at 21000, and Exalted at 42000. Standings below Neutral are specified with negative values: Unfriendly from 0 to -3000, Hostile from -3000 to -6000, and Hated below -6000. In order to specify that the bar towards the next standing should have reached a certain value you would choose the total number of points accordingly, e.g. having filled the bar from Honored to Revered half way (showing in game as 10500/21000 Friendly) is represented by a value of 19500. (This is also explained e.g. at [https://wowpedia.fandom.com/wiki/API_GetFactionInfo](https://wowpedia.fandom.com/wiki/API_GetFactionInfo).)
+
+Finally you can specifiy the text shown for the step. Again following the syntax for quests, if omitted the localized reputation name is filled in automatically and putting `-` will not show any text.
+
+Examples:
+
+`Grind on Deadwood until you are Unfriendly with [REP Timbermaw Hold -3000]`
+
+`Kill Magram Clan Centaur until they [REP Magram Clan Centaur < -6000 hate you]`
+
 ### Codes for steps with semi automatic completion detection
 
 The next set of steps will also be completed automatically while you play a guide but unlike the previous steps progress on these steps is not detected retroactively. This means that when you load a new guide (or reset the current guide) you might have to mark these as completed manually.
@@ -182,17 +212,25 @@ Example: `You can [V]sell vendor loot and resupply and [R] repair here`
 
 #### `A` Faction / races / classes this step applies to
 
-Similar to `GA` you can set to which players one step of your guide applies. Again you can put any combination of a faction, races, or classes here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For players that do not meet the criteria the whole line of the guide will not show up. 
+_(support for reputations added in addon version 2.001)_
 
-When steps address class-/race-specific quests technically you are not required to use the `A`-code since the addon would detect that and not show the whole line in any way. But for making it easier for you to read your guide you might still want to specify it.
+Similar to [`GA`](#ga-faction--races--classes--reputation-this-guide-applies-to) you can set to which players one step of your guide applies. Again you can put any combination of a faction, races, classes, or reputations here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For players that do not meet the criteria the whole line of the guide will not show up. 
 
-Sometimes it might be required to have some lines only show up for certain races / classes even if no race-/class-quests are addressed directly. E.g. certain races might not be required to run and pick up a new flight point but can fly instead since they will have to have come that way earlier anyway. Or when the guide does address a class quest this might change the way or the order other quests are done since the player takes a different route.
+When steps address class-/race-/reputation-specific quests technically you are not required to use the `A`-code since the addon would detect that and not show the whole line in any way. But for making it easier for you to read your guide you might still want to specify it.
+
+Sometimes it might be required to have some lines only show up for certain races / classes / reputations even if no race-/class-/reputation-quests are addressed directly. E.g. certain races might not be required to run and pick up a new flight point but can fly instead since they will have to have come that way earlier anyway. Or when the guide does address a class quest this might change the way or the order other quests are done since the player takes a different route.
+
+When a reputation name is given, as with [`GA`](#ga-faction--races--classes--reputation-this-guide-applies-to) the reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = neutral). The number can be prepended with a '<' to specify that the value should be below the given value. If no value is specified the default is 3000 which means the player has to have a friendly standing. For the details on specifying reputations see the description of [`REP`](#rep-gain-reputation) above.
+
+Note that using the `A` tag with a reputation is not the intended way to mark a step in which you expect the player to actively gain a certain reputation e.g. by grinding mobs. If you were to use it this way the step would disappear rather than be marked as completed. Use [`REP`](#rep-gain-reputation) instead. This tag can be used when certain steps of your guide do not apply to players having chosen a certain faction e.g. Aldor vs Scryers. When a large portion of your guide is only available to players that have chosen a certain reputation you might consider splitting your guide into separate parts and use [`GA`](#ga-faction--races--classes--reputation-this-guide-applies-to) for each part.
 
 Examples:
 
 `Accept [QA3109 Encrypted Rune][A Dwarf,Rogue]` (This actually is the same as just `Accept [QA3109 Encrypted Rune]`)
 
 `In the troll cave keep left until you find and kill Grik'nir the Cold for [QC218 The Stolen Journal][A Warrior,Mage,Hunter,Rogue,Priest,Paladin]` (In the demo guide this step does not show up for warlocks because warlocks need to kill other mobs in that cave for their class quest)
+
+`[G41.71,38.64 Shattrath City]Take the elevator to Aldor Rise [A Aldor]`
 
 #### `O` optional
 
