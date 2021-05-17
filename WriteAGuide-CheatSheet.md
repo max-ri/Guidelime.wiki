@@ -13,3 +13,9 @@
 * Get flight point: `Activate the flight point in [P Thelsamar]`
 * Vendor/Repair: `You can [V]sell vendor loot and resupply and [R]repair here`
 
+Latest additions (added in 1.046 and 2.001 respectively):
+
+* Collect item: `Loot 6 [CI11515,6 Corrupted Soul Shards]`
+* Gain reputation: `Grind on Deadwood until you are Unfriendly with [REP Timbermaw Hold -3000]`
+
+
