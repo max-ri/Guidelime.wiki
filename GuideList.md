@@ -81,7 +81,7 @@
 
 ### Horde
 
-- [Bustea](https://www.curseforge.com/wow/addons/guidelime-busteas-1-60-leveling)
+- [Bustea](https://www.curseforge.com/wow/addons/guidelime-busteas-1-60-leveling) *
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 1-60 
   - **Guide author**: Bustea, Ettern, Freezy3, and DSB
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
