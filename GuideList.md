@@ -49,8 +49,10 @@
   - **Description**: Speed runners whose videos helped make this guide possible include Varrak, Xrewz, Bornlesszero and Judgement so make sure to check them out.
   - **See also**: [sage-guide.netlify.com](https://sage-guide.netlify.com)
 
-- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) *
-  - **Level range**: 1-60
+
+
+- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) *   
+  - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 1-70 
   - **Author**: TUGs - The Unprofessional Gamer
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
 
@@ -75,8 +77,8 @@
 ### Horde
 
 - [Bustea](https://www.curseforge.com/wow/addons/guidelime-busteas-1-60-leveling)
-  - **Level range**: 1-60
-  - **Guide author**: Bustea
+  - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 1-60 
+  - **Guide author**: Bustea, Ettern, Freezy3, and DSB
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
 
 - [Cauthon Luck](https://www.curseforge.com/wow/addons/guidelime_shiku) *
