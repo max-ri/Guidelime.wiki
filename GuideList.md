@@ -12,7 +12,7 @@
   - **Author**: Anschuna
   - **Description**: The guide is intended to help you keep track of which dungeon quest lines need to be completed before visiting a dungeon
 
-- [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide)
+- [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide) *
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 58-61 
   - **Author**: Flymolo
   - **Description**: The entire guide with all Outland zones will be available prior to launch so you can have it ready for live servers on day 1!
@@ -35,6 +35,11 @@
   - **Level range**: 1-60
   - **Author**: Judgement
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Judgement](https://www.youtube.com/channel/UCjk6L4aU7V3ikLIc0Yp4BAA) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Judgement](https://www.twitch.tv/judgement_classicwow)
+
+- [KaraAtta](https://www.curseforge.com/wow/addons/guidelime_karaatta)
+  - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  
+  - **Author**: Arsinite
+  - **Description**: Guiding players through the Bruning Crusade attunement process
 
 - [MarkyMark](https://www.curseforge.com/wow/addons/guidelime_markymark) * 
   - **Level range**: 1-60
@@ -99,7 +104,7 @@
   - **Guide author**: Ettern
   - **See also**: https://www.dreamstate.gg
 
-- [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide)
+- [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide) *
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 58-61 
   - **Author**: Flymolo
   - **Description**: The entire guide with all Outland zones will be available prior to launch so you can have it ready for live servers on day 1!
@@ -140,6 +145,11 @@
   - **Guide author**: Tactics
   - **Authors of the Guidelime version**: Sevenleaves and Aceofluck
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Sevenleaves ](https://twitch.tv/7Leaves) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Tactics](https://twitch.tv/tactics_lol) ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Tactics](https://www.youtube.com/channel/UCAjxOXUfENv468z7O5KLB6w)
+
+- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) *   
+  - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 1-31
+  - **Author**: TUGs - The Unprofessional Gamer
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
 
 - [Zarant](https://github.com/Zarant/Guidelime_Zarant)
    - **Level range**: 1-60
