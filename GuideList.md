@@ -76,12 +76,6 @@
    - **Author**: Will Scarlett Ohara
    - **Description**: Night Elf Hunter guide for Classic Launch Mess<br>This guide includes skinning, bags management, cooking, Hunter quests and first aid.<br>It has been specially created for the Classic launch. It's a pretty straight forward guide so if you are a completely new player, you should use another guide.<br>Expect to be level 12 in about 3h30-4h with it. Some quests are very hard to do solo (in the furbolg's den for example) but at launch you'll find a lot a people to group with (quest items are shared).
 
-- [Zarant](https://github.com/Zarant/Guidelime_Zarant)
-   - **Level range**: 1-60
-   - **Author**: Zarant
-   - **Description**: This is primarily an in-game alliance hunter/warlock speed leveling guide suitable for other classes as well.<br>As of version 5.0, a Troll/Orc hunter route is also included.
-   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Zarant](http://www.twitch.tv/Zarant_)
-
 *: A demo of this guide is included with Guidelime.
 
 ### Horde
@@ -140,22 +134,10 @@
   - **Guide author**: Ouiwee
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Ouiwee](https://www.twitch.tv/Fishfinnatic)
 
-- [Sevenleaves+Tactics](https://github.com/SevenleavesWoW/Sevenleaves-Leveling-Route) *
-  - **Level range**: 1-60
-  - **Guide author**: Tactics
-  - **Authors of the Guidelime version**: Sevenleaves and Aceofluck
-  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Sevenleaves ](https://twitch.tv/7Leaves) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Tactics](https://twitch.tv/tactics_lol) ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Tactics](https://www.youtube.com/channel/UCAjxOXUfENv468z7O5KLB6w)
-
 - [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) *   
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 1-31
   - **Author**: TUGs - The Unprofessional Gamer
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
-
-- [Zarant](https://github.com/Zarant/Guidelime_Zarant)
-   - **Level range**: 1-60
-   - **Author**: Zarant
-   - **Description**: This is primarily an in-game alliance hunter/warlock speed leveling guide suitable for other classes as well.<br>As of version 5.0, a Troll/Orc hunter route is also included.
-   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Zarant](http://www.twitch.tv/Zarant_)
 
 *: A demo of this guide is included with Guidelime.
 
