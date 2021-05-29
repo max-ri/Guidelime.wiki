@@ -16,6 +16,7 @@
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 58-61 
   - **Author**: Flymolo
   - **Description**: The entire guide with all Outland zones will be available prior to launch so you can have it ready for live servers on day 1!
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Video tutorial for this guide](https://www.youtube.com/watch?v=qBD6EyxcwCA)
 
 - [Hakurai - Cowcium](https://www.curseforge.com/wow/addons/guidelime_cowcium)
   - **Level range**: 1-30  
@@ -102,6 +103,7 @@
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 58-61 
   - **Author**: Flymolo
   - **Description**: The entire guide with all Outland zones will be available prior to launch so you can have it ready for live servers on day 1!
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Video tutorial for this guide](https://www.youtube.com/watch?v=qBD6EyxcwCA)
 
 - [Freezy3](https://www.curseforge.com/wow/addons/guidelime_freezy3s-classic-wow-horde-leveling)
   - **Level range**: 1-44
