@@ -45,7 +45,7 @@
 - [KaraAtta](https://www.curseforge.com/wow/addons/guidelime_karaatta)
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  
   - **Author**: Arsinite
-  - **Description**: Guiding players through the Bruning Crusade attunement process
+  - **Description**: Guiding players through the Burning Crusade attunement process
 
 - [MarkyMark](https://www.curseforge.com/wow/addons/guidelime_markymark) * 
   - **Level range**: 1-60
