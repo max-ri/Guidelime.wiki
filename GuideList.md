@@ -12,6 +12,11 @@
   - **Author**: Anschuna
   - **Description**: The guide is intended to help you keep track of which dungeon quest lines need to be completed before visiting a dungeon
 
+- [Caine's Alliance Guides](https://www.curseforge.com/wow/addons/guidelime-caines-alliance-guides)
+  - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">**Level range**: 1-60
+  - **Author**: Malifax-Anathema
+  - **Description**: 1-60 includes Draenei starting zones and new Azeroth quests which will launch with pre-patch.
+
 - [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide) *
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 58-70
   - **Author**: Flymolo
