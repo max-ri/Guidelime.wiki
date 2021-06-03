@@ -1,5 +1,7 @@
 ## Frequently Asked Questions
 
+_These questions answered here were written a while ago so some can answer while not wrong might be slightly outdated. To find the latest version and some additional questiones please do visit the Discord: https://discord.gg/kDXMHsV. You can also ask any other question there!_
+
 #### Where can I find the addon? 
 
 Easiest way to find and intall the addon would be using the twitch client.
