@@ -10,7 +10,7 @@ If you rather want to download the latest stable release (currently at most one 
 
 #### What is the easiest way to install the addon and guides?
 
-The easiest way would be to use the twitch client. Just click "Get more addons" and search for Guidelime and install Guidelime plus any guides you want.
+The easiest way would be to use the CurseForge client. Just click "Get more addons" and search for Guidelime and install Guidelime plus any guides you want.
 
 #### When I have downloaded a guide module where should I install it?
 
