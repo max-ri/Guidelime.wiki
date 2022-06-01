@@ -2,7 +2,7 @@
 
 ### Alliance
 
-- [ahmp](https://www.curseforge.com/wow/addons/guidelime_ahmp) *
+- [ahmp](https://www.curseforge.com/wow/addons/guidelime_ahmp)
   - **Level range**: 1-60
   - **Author**: ahmp
   - **Description**: This guide was used by Ahmp live on stream when he leveled to 60 in less than 4 days /played. This guide (and MarkyMark's) were used by members of the guild Grizzly helping them in beating Ragnaros NA 2nd. Grats!
@@ -17,7 +17,7 @@
   - **Author**: Malifax-Anathema
   - **Description**: 1-60 includes Draenei starting zones and new Azeroth quests which will launch with pre-patch.
 
-- [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide) *
+- [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide)
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 58-70
   - **Author**: Flymolo
   - **Description**: The entire guide with all Outland zones will be available prior to launch so you can have it ready for live servers on day 1!
@@ -30,14 +30,14 @@
   - **Description**: based on [his video guide](https://www.youtube.com/playlist?list=PLiIDj0gsjp3Ci8YDgs12T83TWYvzQymHn)
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](https://www.twitch.tv/hakurai)
 
-- [Hakurai - しくしく](https://www.curseforge.com/wow/addons/guidelime_shiku) *
+- [Hakurai - しくしく](https://www.curseforge.com/wow/addons/guidelime_shiku)
   - **Level range**: 1-60
   - **Guide author**: Hakurai
   - **Author of the Guidelime version**: しくしく (Shikushiku) 
   - **Description**: another version of [his video guide](https://www.youtube.com/playlist?list=PLiIDj0gsjp3Ci8YDgs12T83TWYvzQymHn) 
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Hakurai](https://www.youtube.com/user/Domeran) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Hakurai](https://www.twitch.tv/hakurai) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
 
-- [Judgement](https://www.curseforge.com/wow/addons/guidelime_judgementalliance1-60) *
+- [Judgement](https://www.curseforge.com/wow/addons/guidelime_judgementalliance1-60)
   - **Level range**: 1-60
   - **Author**: Judgement
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Judgement](https://www.youtube.com/channel/UCjk6L4aU7V3ikLIc0Yp4BAA) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Judgement](https://www.twitch.tv/judgement_classicwow)
@@ -47,7 +47,7 @@
   - **Author**: Arsinite
   - **Description**: Guiding players through the Burning Crusade attunement process
 
-- [MarkyMark](https://www.curseforge.com/wow/addons/guidelime_markymark) * 
+- [MarkyMark](https://www.curseforge.com/wow/addons/guidelime_markymark) 
   - **Level range**: 1-60
   - **Author**: MarkyMark
   - **Description**: Best suited for a group of at least 2, if not 3+. This guide (and Ahmp's) were used by members of the guild Grizzly helping them in beating Ragnaros NA 2nd. Grats!
@@ -59,7 +59,7 @@
   - **Description**: My guide is optimized for leveling and it is helping the average player through the quests. Sometimes they send you to the other side of the world, thats where routing becomes super important. I have alot of experience from private servers and retail vanilla. I have been raiding for the highest level on servers like Emerald Dream (Feenix) and Nighthaven (Elysium-project).
   - **See also**: <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [Poww](https://discord.gg/Wp28FVF) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Poww](https://www.twitch.tv/powwstreams)
 
-- [Sage Guide](https://www.curseforge.com/wow/addons/guidelime_Sage) *
+- [Sage Guide](https://www.curseforge.com/wow/addons/guidelime_Sage)
   - **Level range**: 1-60
   - **Author**: Sage
   - **Description**: Speed runners whose videos helped make this guide possible include Varrak, Xrewz, Bornlesszero and Judgement so make sure to check them out.
@@ -67,7 +67,7 @@
 
 
 
-- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) *   
+- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs)   
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 1-70 
   - **Author**: TUGs - The Unprofessional Gamer
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
@@ -77,34 +77,33 @@
   - **Author**: TUGs - The Unprofessional Gamer
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
 
-- [Will Scarlett Ohara Night Elf Hunter](https://www.curseforge.com/wow/addons/guidelime_willscarlettohara-night-elf-hunter) *
+- [Will Scarlett Ohara Night Elf Hunter](https://www.curseforge.com/wow/addons/guidelime_willscarlettohara-night-elf-hunter)
    - **Level range**: 1-12
    - **Author**: Will Scarlett Ohara
    - **Description**: Night Elf Hunter guide for Classic Launch Mess<br>This guide includes skinning, bags management, cooking, Hunter quests and first aid.<br>It has been specially created for the Classic launch. It's a pretty straight forward guide so if you are a completely new player, you should use another guide.<br>Expect to be level 12 in about 3h30-4h with it. Some quests are very hard to do solo (in the furbolg's den for example) but at launch you'll find a lot a people to group with (quest items are shared).
 
-*: A demo of this guide is included with Guidelime.
 
 ### Horde
 
-- [Bustea](https://www.curseforge.com/wow/addons/guidelime-busteas-1-60-leveling) *
+- [Bustea](https://www.curseforge.com/wow/addons/guidelime-busteas-1-60-leveling)
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 1-60 
   - **Guide author**: Bustea, Ettern, Freezy3, and DSB
   - **Description**: Bustea's awesome 12-60 guide is complemented by guides for all the starting zones (including Blood Elf) by Ettern, Freezy3, and DSB.
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
 
-- [Cauthon Luck](https://www.curseforge.com/wow/addons/guidelime_shiku) *
+- [Cauthon Luck](https://www.curseforge.com/wow/addons/guidelime_shiku)
   - **Level range**: 1-10
   - **Guide author**: Cauthon Luck
   - **Author of the Guidelime version**: しくしく (Shikushiku)
   - **Description**: Made from Cauthon Luck's Video Guide
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[CauthonLuck](https://youtube.com/SpacedNeedle) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Cauthon Luck](https://www.twitch.tv/cauthonluck) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[しくしく](https://twitch.tv/AngelsoulTV) [KOABD](https://www.guilded.gg/KOABD)
 
-- [Ettern](https://www.curseforge.com/wow/addons/guidelime_ettern) *
+- [Ettern](https://www.curseforge.com/wow/addons/guidelime_ettern)
   - **Level range**: 1-42
   - **Guide author**: Ettern
   - **See also**: https://www.dreamstate.gg
 
-- [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide) *
+- [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide)
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 58-70
   - **Author**: Flymolo
   - **Description**: The entire guide with all Outland zones will be available prior to launch so you can have it ready for live servers on day 1!
@@ -136,15 +135,12 @@
   - **Guide author**: Olo
   - **Description**: 1-12 is largely based on Est's route, rest is based on Tactics route but with a lot of changes and adjustments made by myself to help with mages.
 
-- [Ouiwee](https://www.curseforge.com/wow/addons/guidelime_ouiwee) *
+- [Ouiwee](https://www.curseforge.com/wow/addons/guidelime_ouiwee)
   - **Level range**: 1-45
   - **Guide author**: Ouiwee
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Ouiwee](https://www.twitch.tv/Fishfinnatic)
 
-- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) *   
+- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) 
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  **Level range**: 1-31
   - **Author**: TUGs - The Unprofessional Gamer
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
-
-*: A demo of this guide is included with Guidelime.
-
