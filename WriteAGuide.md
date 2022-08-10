@@ -14,7 +14,7 @@ The following codes can be used:
 
 ### Codes that contain information about your guide
 
-These codes should each only be used once in your guide. (If there is more than one of a kind, all but the last one will be ignored.) You can put them anywhere in your guide. At the beginning would make most sense. It makes no difference whether you put each on a separate line of text or all in the same line.
+**These codes should each only be used once in your guide.** (If there is more than one of a kind, all but the last one will be ignored.) You can put them anywhere in your guide. At the beginning would make most sense. It makes no difference whether you put each on a separate line of text or all in the same line.
 
 #### `N` Name and level range of the guide 
 
@@ -32,17 +32,19 @@ Example: `[D My personal guide to the *gnome/dwarf* starting zone \\https://gith
 
 Whenever this is set and a player finishes your guide the user can proceed with the guide named here with only one click. So if you are writing a series of guides this should be used to connect one guide of the series with the next.
 
-Only guides selectable by the current player are listed as a possible choice. See the description of [`GA`](#ga-faction--races--classes--reputation-this-guide-applies-to) below.
+Only guides selectable by the current player are listed as a possible choice. See the description of [`GA`](#ga-faction--races--classes--reputations-this-guide-applies-to) below.
 
 If a guide contains multiple `NX` codes for selectable guides, different routes are offered as alternatives. A link to each guide is presented.
 
 Example: `[NX 6-12 Dun Morogh]`
 
-#### `GA` Faction / races / classes / reputation this guide applies to
+#### `GA` Faction / races / classes / reputations this guide applies to
 
 _(support for reputations added in addon version 2.001)_
 
 Here you can set what players will be seeing your guide in the guides list. You can put any combination of a faction, races, classes, or reputations here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For guides for the starting zones you would put the respective races here. Later guides would only specify the faction. Maybe you are writing a guide only for a specific class? (Maybe for one of the lengthy class quest chains?) You can then put that class here and only players of that class will be able to see and select this guide.
+
+If only a part of your guide applies to certain players, e.g. a guide for a zone also contains class specific quests, then you will not want to use `GA` since this would make the whole guide selectable to certain players only. For details on how to make parts of the guide apply to certain players only see the description of [`A`](#a-faction--races--classes--reputations-this-step-applies-to) below.
 
 When a reputation name is given, the guide is only selectable when the player has reached a certain reputation with the given faction. (An example could be having two separate guides for a zone such as Shadowmoon Valley for players who chose Aldor vs Scryers.) The reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = eutral). The number can be prepended with a '<' to specify that the value should be below the given value. If no value is specified the default is 3000 which means the player has to have a Friendly standing. For the details on specifying reputations see the description of [`REP`](#rep-gain-reputation) below.
 
@@ -210,19 +212,19 @@ Example: `You can [V]sell vendor loot and resupply and [R] repair here`
 
 ### Codes that contain extra information concerning one step of your guide
 
-#### `A` Faction / races / classes this step applies to
+#### `A` Faction / races / classes / reputations this step applies to
 
 _(support for reputations added in addon version 2.001)_
 
-Similar to [`GA`](#ga-faction--races--classes--reputation-this-guide-applies-to) you can set to which players one step of your guide applies. Again you can put any combination of a faction, races, classes, or reputations here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For players that do not meet the criteria the whole line of the guide will not show up. 
+Similar to [`GA`](#ga-faction--races--classes--reputations-this-guide-applies-to) you can set to which players one step of your guide applies. Again you can put any combination of a faction, races, classes, or reputations here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For players that do not meet the criteria the whole line of the guide will not show up. 
 
 When steps address class-/race-/reputation-specific quests technically you are not required to use the `A`-code since the addon would detect that and not show the whole line in any way. But for making it easier for you to read your guide you might still want to specify it.
 
 Sometimes it might be required to have some lines only show up for certain races / classes / reputations even if no race-/class-/reputation-quests are addressed directly. E.g. certain races might not be required to run and pick up a new flight point but can fly instead since they will have to have come that way earlier anyway. Or when the guide does address a class quest this might change the way or the order other quests are done since the player takes a different route.
 
-When a reputation name is given, as with [`GA`](#ga-faction--races--classes--reputation-this-guide-applies-to) the reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = Neutral). The number can be prepended with a '<' to specify that the value should be below the given value. If no value is specified the default is 3000 which means the player has to have a Friendly standing. For the details on specifying reputations see the description of [`REP`](#rep-gain-reputation) above.
+When a reputation name is given, as with [`GA`](#ga-faction--races--classes--reputations-this-guide-applies-to) the reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = Neutral). The number can be prepended with a '<' to specify that the value should be below the given value. If no value is specified the default is 3000 which means the player has to have a Friendly standing. For the details on specifying reputations see the description of [`REP`](#rep-gain-reputation) above.
 
-Note that using the `A` tag with a reputation is not the intended way to mark a step in which you expect the player to actively gain a certain reputation e.g. by grinding mobs. If you were to use it this way the step would disappear rather than be marked as completed. Use [`REP`](#rep-gain-reputation) instead. This tag can be used when certain steps of your guide do not apply to players having chosen a certain faction e.g. Aldor vs Scryers. When a large portion of your guide is only available to players that have chosen a certain reputation you might consider splitting your guide into separate parts and use [`GA`](#ga-faction--races--classes--reputation-this-guide-applies-to) for each part.
+Note that using the `A` tag with a reputation is not the intended way to mark a step in which you expect the player to actively gain a certain reputation e.g. by grinding mobs. If you were to use it this way the step would disappear rather than be marked as completed. Use [`REP`](#rep-gain-reputation) instead. This tag can be used when certain steps of your guide do not apply to players having chosen a certain faction e.g. Aldor vs Scryers. When a large portion of your guide is only available to players that have chosen a certain reputation you might consider splitting your guide into separate parts and use [`GA`](#ga-faction--races--classes--reputations-this-guide-applies-to) for each part.
 
 Examples:
 
