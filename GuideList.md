@@ -23,6 +23,11 @@
   - **Description**: The entire guide with all Outland zones will be available prior to launch so you can have it ready for live servers on day 1!
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Video tutorial for this guide](https://www.youtube.com/watch?v=qBD6EyxcwCA)
 
+- [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
+  - <img src="https://user-images.githubusercontent.com/51713394/186234807-ce73fd8d-2a38-4f22-8bfb-3cfcf5f72cc6.png" height="25" width="65">  
+  - **Author**: Sambuko
+  - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
+
 - [Hakurai - Cowcium](https://www.curseforge.com/wow/addons/guidelime_cowcium)
   - **Level range**: 1-30  
   - **Guide author**: Hakurai
@@ -115,6 +120,11 @@
   - **Author of the Guidelime version**: Freezy3
   - **Description**: Firstly this guide was created, routed and prepared initially by CauthonLuck.<br>One thing to note is at 14 and onward the routing for class training becomes a lot less accurate as people and specs level at difference paces and things change.<br>So best practice is to find good times to go train class skills and professions. This guide also skips all dungeon quests but by all means feel free to go around, pick up dungeon quests and run them. In the end it's all about having the most amount of fun possible.
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[CauthonLuck](https://youtube.com/SpacedNeedle) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[CauthonLuck](https://twitch.tv/CauthonLuck) 
+
+- [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
+  - <img src="https://user-images.githubusercontent.com/51713394/186234807-ce73fd8d-2a38-4f22-8bfb-3cfcf5f72cc6.png" height="25" width="65">  
+  - **Author**: Sambuko
+  - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
 
 - [Hakurai Dungeon Grind](https://www.curseforge.com/wow/addons/guidelime_dungeongrind)
   - **Level range**: 11-60
