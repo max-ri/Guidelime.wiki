@@ -1,4 +1,4 @@
-## List of all available guides for Guidelime
+## List of (all) available guides for Guidelime
 
 ### Alliance
 
