@@ -21,7 +21,7 @@
   - **Description**: 1-60 includes Draenei starting zones and new Azeroth quests which launched with TBC pre-patch.
 
 - [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide)
-  - **Epansions**: <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  
   - **Level range**: 58-70
   - **Author**: Flymolo
   - **Description**: Guide to all Outland zones
