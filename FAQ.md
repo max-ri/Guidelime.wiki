@@ -44,7 +44,7 @@ When a quest does not trigger this would be an error in the guide. Please help t
 
 #### When I save a guide via the editor, where is it saved to?
 
-They are saved to World of Warcraftclassic\WTF\Account*Account*\SavedVariables\Guidelime-master.lua
+They are saved to World of Warcraft\\\_classic\_\\WTF\\Account\\*Account*\\SavedVariables\\Guidelime.lua
 
 #### How can I get my own guide into the addon / share guides that i have written (either with the in-built editor or outside of the client) with other people?
 
