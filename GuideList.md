@@ -2,17 +2,16 @@
 
 ### Alliance
 
-- [ahmp](https://www.curseforge.com/wow/addons/guidelime_ahmp)
-  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">
-  - **Level range**: 1-60
-  - **Author**: ahmp
-  - **Description**: This guide was used by Ahmp live on stream when he leveled to 60 in less than 4 days /played. This guide (and MarkyMark's) were used by members of the guild Grizzly helping them in beating Ragnaros NA 2nd. Grats!
-  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[ahmp](https://www.twitch.tv/ahmpy)
+- [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">  
+  - **Author**: Sambuko
+  - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
 
-- [Anschuna | Alliance Dungeon Quest Guide](https://www.curseforge.com/wow/addons/guidelime_anschuna-alliance-dungeon-quest-guide)
-  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">
-  - **Author**: Anschuna
-  - **Description**: The guide is intended to help you keep track of which dungeon quest lines need to be completed before visiting a dungeon
+- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs)   
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
+  - **Level range**: 1-80 
+  - **Author**: TUGs - The Unprofessional Gamer
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
 
 - [Caine's Alliance Guides](https://www.curseforge.com/wow/addons/guidelime-caines-alliance-guides)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">
@@ -27,10 +26,22 @@
   - **Description**: Guide to all Outland zones
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Video tutorial for this guide](https://www.youtube.com/watch?v=qBD6EyxcwCA)
 
-- [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
-  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">  
-  - **Author**: Sambuko
-  - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
+- [KaraAtta](https://www.curseforge.com/wow/addons/guidelime_karaatta)
+  - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  
+  - **Author**: Arsinite
+  - **Description**: Guiding players through the Burning Crusade attunement process
+
+- [ahmp](https://www.curseforge.com/wow/addons/guidelime_ahmp)
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">
+  - **Level range**: 1-60
+  - **Author**: ahmp
+  - **Description**: This guide was used by Ahmp live on stream when he leveled to 60 in less than 4 days /played. This guide (and MarkyMark's) were used by members of the guild Grizzly helping them in beating Ragnaros NA 2nd. Grats!
+  - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[ahmp](https://www.twitch.tv/ahmpy)
+
+- [Anschuna | Alliance Dungeon Quest Guide](https://www.curseforge.com/wow/addons/guidelime_anschuna-alliance-dungeon-quest-guide)
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">
+  - **Author**: Anschuna
+  - **Description**: The guide is intended to help you keep track of which dungeon quest lines need to be completed before visiting a dungeon
 
 - [Hakurai - Cowcium](https://www.curseforge.com/wow/addons/guidelime_cowcium)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">  
@@ -54,11 +65,6 @@
   - **Author**: Judgement
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Judgement](https://www.youtube.com/channel/UCjk6L4aU7V3ikLIc0Yp4BAA) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Judgement](https://www.twitch.tv/judgement_classicwow)
 
-- [KaraAtta](https://www.curseforge.com/wow/addons/guidelime_karaatta)
-  - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  
-  - **Author**: Arsinite
-  - **Description**: Guiding players through the Burning Crusade attunement process
-
 - [MarkyMark](https://www.curseforge.com/wow/addons/guidelime_markymark) 
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">  
   - **Level range**: 1-60
@@ -80,14 +86,6 @@
   - **Description**: Speed runners whose videos helped make this guide possible include Varrak, Xrewz, Bornlesszero and Judgement so make sure to check them out.
   - **See also**: [sage-guide.netlify.com](https://sage-guide.netlify.com)
 
-
-
-- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs)   
-  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
-  - **Level range**: 1-80 
-  - **Author**: TUGs - The Unprofessional Gamer
-  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
-
 - [TUGs - 5man Dungeon Leveling](https://www.curseforge.com/wow/addons/guidelime-5man-dungeon-leveling)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">  
   - **Level range**: 1-60
@@ -103,12 +101,30 @@
 
 ### Horde
 
+- [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
+  - **Author**: Sambuko
+  - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
+
+- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) 
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120"> 
+  - **Level range**: 1-80 
+  - **Author**: TUGs - The Unprofessional Gamer
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
+
 - [Bustea](https://www.curseforge.com/wow/addons/guidelime-busteas-1-60-leveling)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">
   - **Level range**: 1-60 
   - **Guide author**: Bustea, Ettern, Freezy3, and DSB
   - **Description**: Bustea's awesome 12-60 guide is complemented by guides for all the starting zones (including Blood Elf) by Ettern, Freezy3, and DSB.
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Bustea](https://twitch.tv/bustea)
+
+- [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide)
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  
+  - **Level range**: 58-70
+  - **Author**: Flymolo
+  - **Description**: Guide to all Outland zones
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Video tutorial for this guide](https://www.youtube.com/watch?v=qBD6EyxcwCA)
 
 - [Cauthon Luck](https://www.curseforge.com/wow/addons/guidelime_shiku)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">  
@@ -124,13 +140,6 @@
   - **Guide author**: Ettern
   - **See also**: https://www.dreamstate.gg
 
-- [Flymolo](https://www.curseforge.com/wow/addons/guidelime_flymolos-outland-leveling-guide)
-  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  
-  - **Level range**: 58-70
-  - **Author**: Flymolo
-  - **Description**: Guide to all Outland zones
-  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Video tutorial for this guide](https://www.youtube.com/watch?v=qBD6EyxcwCA)
-
 - [Freezy3](https://www.curseforge.com/wow/addons/guidelime_freezy3s-classic-wow-horde-leveling)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">  
   - **Level range**: 1-44
@@ -138,11 +147,6 @@
   - **Author of the Guidelime version**: Freezy3
   - **Description**: Firstly this guide was created, routed and prepared initially by CauthonLuck.<br>One thing to note is at 14 and onward the routing for class training becomes a lot less accurate as people and specs level at difference paces and things change.<br>So best practice is to find good times to go train class skills and professions. This guide also skips all dungeon quests but by all means feel free to go around, pick up dungeon quests and run them. In the end it's all about having the most amount of fun possible.
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[CauthonLuck](https://youtube.com/SpacedNeedle) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[CauthonLuck](https://twitch.tv/CauthonLuck) 
-
-- [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
-  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
-  - **Author**: Sambuko
-  - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
 
 - [Hakurai Dungeon Grind](https://www.curseforge.com/wow/addons/guidelime_dungeongrind)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">  
@@ -171,9 +175,3 @@
   - **Level range**: 1-45
   - **Guide author**: Ouiwee
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Ouiwee](https://www.twitch.tv/Fishfinnatic)
-
-- [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) 
-  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120"> 
-  - **Level range**: 1-80 
-  - **Author**: TUGs - The Unprofessional Gamer
-  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
