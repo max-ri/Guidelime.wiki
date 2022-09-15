@@ -1,11 +1,15 @@
 ## List of (all) available guides for Guidelime
 
+- [Alliance](#alliance)
+  - [Leveling Guides](#alliance-leveling)
+  - [Other Guides](#alliance-other)
+- [Horde](#horde)
+  - [Leveling Guides](#horde-leveling)
+  - [Other Guides](#horde-other)
+
 ### Alliance
 
-- [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
-  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">  
-  - **Author**: Sambuko
-  - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
+#### Leveling Guides <a name="alliance-leveling"></a>
 
 - [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs)   
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
@@ -26,22 +30,12 @@
   - **Description**: Guide to all Outland zones
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Video tutorial for this guide](https://www.youtube.com/watch?v=qBD6EyxcwCA)
 
-- [KaraAtta](https://www.curseforge.com/wow/addons/guidelime_karaatta)
-  - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  
-  - **Author**: Arsinite
-  - **Description**: Guiding players through the Burning Crusade attunement process
-
 - [ahmp](https://www.curseforge.com/wow/addons/guidelime_ahmp)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">
   - **Level range**: 1-60
   - **Author**: ahmp
   - **Description**: This guide was used by Ahmp live on stream when he leveled to 60 in less than 4 days /played. This guide (and MarkyMark's) were used by members of the guild Grizzly helping them in beating Ragnaros NA 2nd. Grats!
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[ahmp](https://www.twitch.tv/ahmpy)
-
-- [Anschuna | Alliance Dungeon Quest Guide](https://www.curseforge.com/wow/addons/guidelime_anschuna-alliance-dungeon-quest-guide)
-  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">
-  - **Author**: Anschuna
-  - **Description**: The guide is intended to help you keep track of which dungeon quest lines need to be completed before visiting a dungeon
 
 - [Hakurai - Cowcium](https://www.curseforge.com/wow/addons/guidelime_cowcium)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">  
@@ -98,13 +92,25 @@
    - **Author**: Will Scarlett Ohara
    - **Description**: Night Elf Hunter guide for Classic Launch Mess<br>This guide includes skinning, bags management, cooking, Hunter quests and first aid.<br>It has been specially created for the Classic launch. It's a pretty straight forward guide so if you are a completely new player, you should use another guide.<br>Expect to be level 12 in about 3h30-4h with it. Some quests are very hard to do solo (in the furbolg's den for example) but at launch you'll find a lot a people to group with (quest items are shared).
 
-
-### Horde
+#### Other Guides <a name="alliance-other"></a>
 
 - [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
-  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">  
   - **Author**: Sambuko
   - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
+
+- [KaraAtta](https://www.curseforge.com/wow/addons/guidelime_karaatta)
+  - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  
+  - **Author**: Arsinite
+  - **Description**: Guiding players through the Burning Crusade attunement process
+
+- [Anschuna | Alliance Dungeon Quest Guide](https://www.curseforge.com/wow/addons/guidelime_anschuna-alliance-dungeon-quest-guide)
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">
+  - **Author**: Anschuna
+  - **Description**: The guide is intended to help you keep track of which dungeon quest lines need to be completed before visiting a dungeon
+
+
+### Horde
 
 - [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) 
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120"> 
@@ -175,3 +181,11 @@
   - **Level range**: 1-45
   - **Guide author**: Ouiwee
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Ouiwee](https://www.twitch.tv/Fishfinnatic)
+
+#### Other Guides <a name="horde-other"></a>
+
+- [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
+  - **Author**: Sambuko
+  - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
+
