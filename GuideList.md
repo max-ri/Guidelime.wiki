@@ -1,15 +1,15 @@
 ## List of (all) available guides for Guidelime
 
 - [Alliance](#alliance)
-  - [Leveling Guides](#alliance-leveling)
-  - [Other Guides](#alliance-other)
+  - [Leveling Guides](#leveling-guides)
+  - [Other Guides](#other-guides)
 - [Horde](#horde)
-  - [Leveling Guides](#horde-leveling)
-  - [Other Guides](#horde-other)
+  - [Leveling Guides](#leveling-guides-1)
+  - [Other Guides](#other-guides-1)
 
 ### Alliance
 
-#### Leveling Guides <a name="alliance-leveling"></a>
+#### Leveling Guides
 
 - [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs)   
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
@@ -92,7 +92,7 @@
    - **Author**: Will Scarlett Ohara
    - **Description**: Night Elf Hunter guide for Classic Launch Mess<br>This guide includes skinning, bags management, cooking, Hunter quests and first aid.<br>It has been specially created for the Classic launch. It's a pretty straight forward guide so if you are a completely new player, you should use another guide.<br>Expect to be level 12 in about 3h30-4h with it. Some quests are very hard to do solo (in the furbolg's den for example) but at launch you'll find a lot a people to group with (quest items are shared).
 
-#### Other Guides <a name="alliance-other"></a>
+#### Other Guides
 
 - [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">  
@@ -112,7 +112,7 @@
 
 ### Horde
 
-#### Leveling Guides <a name="horde-leveling"></a>
+#### Leveling Guides
 
 - [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) 
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120"> 
@@ -184,7 +184,7 @@
   - **Guide author**: Ouiwee
   - **See also**: ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Ouiwee](https://www.twitch.tv/Fishfinnatic)
 
-#### Other Guides <a name="horde-other"></a>
+#### Other Guides
 
 - [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
