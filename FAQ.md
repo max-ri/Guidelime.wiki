@@ -60,21 +60,25 @@ You can put donations links for example on your curseforge page, but not into th
 
 #### Is Guidelime available for Burning Crusade Classic? Are there any guides for Draenei, Blood Elf, Outland? ####
 
-Yes! The addon is fully compatible with TBC and even contains a couple of new features. It does contain demo guides for Draenei and Blood Elf starting zones and for Hellfire Peninsula. As with all demos you can download the full guides for free when you have finished the demo. There are guides available for Alliance and Horde for leveling up to 70.
+Yes! The addon is fully compatible with TBC and even contains a couple of new features. There are guides available for Alliance and Horde for leveling up to 70.
 
-#### Do I need a separate version of the addon for TBCC / Classic era? ####
+### WRATH OF THE LICH KING CLASSIC ###
 
-No, the current version of the addon works for both game versions. Nevertheless there are currently two version of the addon available to download. These only differ in the game version number they name they support. This should make it easier to install the addon in both versions of the game. 
+#### What about Wrath of the Lich King? Are there guides too? ####
 
-#### Guidelime says install either 'Questie' or 'ClassicCodex'. Apparently it requires another addon. Is this correct? This has not been the case so far. ####
+Yes! The addon is fully compatible with Wrath as well. There is a guide available for Alliance and Horde for leveling from 1-80 including the Death Knight starting zone and Northrend.
+
+#### Do I need a separate version of the addon for WOTLK / Classic era? ####
+
+Yes, when installing the addon please check that you are having the correct download for your game version.
+
+#### Guidelime says I have to install 'Questie'. Apparently it requires another addon. Is this correct? This has not been the case in the past. ####
 
 Yes, in order to use Guidelime for TBC you will need to install Questie as well. (You can use any addon manager to install it or download it from https://www.curseforge.com/wow/addons/questie.)
-As an alternative to Questie you can use ClassicCodex too. If you are already using ClassicCodex anyway then you will not need to install Questie as this would be redundant. The data provided by both these addons to Guidelime is (mostly) identical. There is no advantage over using one over the other.
-ClassicCodex is found on https://www.curseforge.com/wow/addons/classiccodex.
-If you are playing on Classic era you can run Guidelime without another addon as you might have been used to. In TBC when loading a guide that contains any new quest you will see a message telling you to install either 'Questie' or 'ClassicCodex'.
+If you are playing on Classic era you can run Guidelime without another addon as you might have been used to. In TBC when loading a guide that contains any new quest you will see a message telling you to install 'Questie'.
 
-#### But why?? I'm using Guidelime so I do not have to use Questie/ClassicCodex. ####
+#### But why?? I'm using Guidelime so I do not have to use Questie. ####
 
-Questie or ClassicCodex is used as a quest database. It provides a lot of important data to Guidelime such as locations of npcs and mob spawns, also quest prerequisites, and localized names. Without this data TBC guides could not be used at all. A great advantage of relying on the database provided by another addon instead of the static internal database which was used for Classic is also that they get regular updates. So in case there should be errors in the data these will likely get fixed soon.
+Questie is used as a quest database. It provides a lot of important data to Guidelime such as locations of npcs and mob spawns, also quest prerequisites, and localized names. Collecting and maintaining this data is a huge amount of work and we are thankful to be able to access it. Without this data WOTLK/TBC guides could not be used at all. A great advantage of relying on the database provided by another addon instead of the static internal database which was used for Classic is also that they get regular updates. So in case there should be errors in the data these will likely get fixed soon.
 
-If you do not like Questie/ClassicCodex cluttering your map with exclamation and question marks and mob spawn locations just press "Hide Questie" respectively in ClassicCodex select "No quests" in the dropdown. Since Guidelime will show all the positions relevant for your current guide step this is very much recommended. 
+If you do not like Questie cluttering your map with exclamation and question marks and mob spawn locations just press "Hide Questie". Since Guidelime will show all the positions relevant for your current guide step this is very much recommended. 
