@@ -74,7 +74,7 @@ Yes, when installing the addon please check that you are having the correct down
 
 #### Guidelime says I have to install 'Questie'. Apparently it requires another addon. Is this correct? This has not been the case in the past. ####
 
-Yes, in order to use Guidelime for TBC you will need to install Questie as well. (You can use any addon manager to install it or download it from https://www.curseforge.com/wow/addons/questie.)
+Yes, in order to use Guidelime for WOTLK you will need to install Questie as well. (You can use any addon manager to install it or download it from https://www.curseforge.com/wow/addons/questie.)
 If you are playing on Classic era you can run Guidelime without another addon as you might have been used to. In TBC when loading a guide that contains any new quest you will see a message telling you to install 'Questie'.
 
 #### But why?? I'm using Guidelime so I do not have to use Questie. ####
