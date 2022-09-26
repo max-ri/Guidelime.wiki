@@ -56,15 +56,15 @@ Examples:
 
 #### `GL` Disable automatic generation of additional locations
 
-Type `[GL off]` at any place in your guide in order to disable the generation of additional locations (see [`L`](#l-location) below) for quest completion steps `[QC]`. Per default the addon will try to generate automatic additional locations  for spawn locations for quest mobs (sword icon) and mobs dropping quest items (bag icon) and also locations of clickable quest game objects (gear icon). If you want more control over the placement of these icons you can disable the automatic generation. But keep in mind that automatic placement of additional locations is disabled for a quest step whenever one or more additional locations are added to the same line using the `L`-code. Therefore if you only want to place the additional markers manually for single quests while keeping the automatic ones for all other quests you will not want to use `GL off`. Use this only when you want to disable automatically placed additional locations for your whole guide.
+Type `[GL off]` at any place in your guide in order to disable the generation of additional locations (see [`L`](#l-location) below) for quest completion steps `QC`. Per default the addon will try to generate automatic additional locations  for spawn locations for quest mobs (sword icon) and mobs dropping quest items (bag icon) and also locations of clickable quest game objects (gear icon). If you want more control over the placement of these icons you can disable the automatic generation. But keep in mind that automatic placement of additional locations is disabled for a quest step whenever one or more additional locations are added to the same line using the `L`-code. Therefore if you only want to place the additional markers manually for single quests while keeping the automatic ones for all other quests you will not want to use `GL off`. Use this only when you want to disable automatically placed additional locations for your whole guide.
 
 #### `GG` Disable automatic generation of waypoint locations
 
-Type `[GG off]` at any place in your guide in order to disable the generation of waypoint locations (see [`G`](#g-go-to) below) for quest steps `[Q]` and flight steps `F` and `P`. Per default the addon will try to generate automatic waypoint locations  for all quest steps and also for flight steps (nearest flight point for `F`and specified flight point for `P`). If you want more control over the placement of the waypoints you can disable the automatic generation. But keep in mind that automatic placement of waypoints is disabled whenever one or more waypoint locations are added to the same line using the `G`-code. Therefore if you only want to place the waypoints manually for single steps while keeping the automatic ones for all others you will not want to use `GG off`. Use this only when you want to disable automatically placed additional locations for your whole guide. (Since automatic waypoint locations are usually accurate using `GG off` is not recommended for any guide. It merely exists in order to complement `GL off`.)
+Type `[GG off]` at any place in your guide in order to disable the generation of waypoint locations (see [`G`](#g-go-to) below) for quest steps `Q` and flight steps `F` and `P`. Per default the addon will try to generate automatic waypoint locations  for all quest steps and also for flight steps (nearest flight point for `F`and specified flight point for `P`). If you want more control over the placement of the waypoints you can disable the automatic generation. But keep in mind that automatic placement of waypoints is disabled whenever one or more waypoint locations are added to the same line using the `G`-code. Therefore if you only want to place the waypoints manually for single steps while keeping the automatic ones for all others you will not want to use `GG off`. Use this only when you want to disable automatically placed additional locations for your whole guide. (Since automatic waypoint locations are usually accurate using `GG off` is not recommended for any guide. It merely exists in order to complement `GL off`.)
 
 #### `GI` Disable automatic generation of use item buttons
 
-Type `[GI off]` at any place in your guide in order to disable the generation of use item buttons (see [`UI`](#ui-use-item) below) for quest steps `[Q]` and hearth steps `H`. Per default the addon will try to generate use item button for quest accept steps for all quests started by an item and for other quest steps involving usable quest items and also for hearth steps for showing a button to use the hearthstone. If you want more control over the placement of these buttons you can disable the automatic generation. But keep in mind that automatic placement of use item buttons is disabled for a step whenever one or more buttons are added to the same line using the `UI`-code. The automatic placement can also be disabled without adding a button with the code `UI0-`. Therefore if you only want to place the use item buttons manually for single steps while keeping the automatic ones for all other you will not want to use `GI off`. Use this only when you want to disable automatically placed use item buttons for your whole guide.
+Type `[GI off]` at any place in your guide in order to disable the generation of use item buttons (see [`UI`](#ui-use-item) below) for quest steps `Q` and hearth steps `H`. Per default the addon will try to generate use item button for quest accept steps for all quests started by an item and for other quest steps involving usable quest items and also for hearth steps for showing a button to use the hearthstone. If you want more control over the placement of these buttons you can disable the automatic generation. But keep in mind that automatic placement of use item buttons is disabled for a step whenever one or more buttons are added to the same line using the `UI`-code. The automatic placement can also be disabled without adding a button with the code `UI0-`. Therefore if you only want to place the use item buttons manually for single steps while keeping the automatic ones for all other you will not want to use `GI off`. Use this only when you want to disable automatically placed use item buttons for your whole guide.
 
 ### Codes for steps with automatic completion detection
 
@@ -176,13 +176,13 @@ The next set of steps will also be completed automatically while you play a guid
 
 #### `H` Use hearthstone
 
-Using the hearthstone will always complete an active `[H]`-code even when the hearthstone was not set to the correct location. Currently no check for the specified hearth location is implemented.
+Using the hearthstone will always complete an active `H`-code even when the hearthstone was not set to the correct location. Currently no check for the specified hearth location is implemented.
 
 Example: `Hearth to [H Thelsamar]`
 
 #### `S` Set hearthstone
 
-Setting the hearthstone will always complete an active `[S]`-code even when the hearthstone was not set to the correct location. Currently no check for the specified hearth location is implemented.
+Setting the hearthstone will always complete an active `S`-code even when the hearthstone was not set to the correct location. Currently no check for the specified hearth location is implemented.
 
 Example : `Set hearth in [S Goldshire]`
 
@@ -196,7 +196,7 @@ Example: `Fly to [F Thelsamar]`
 
 #### `P` Get a new flight point
 
-Getting a new flight point will always complete an active `[P]`-code even when the player activated a different flight point than specified. Currently no check for the specified hearth location is implemented. Also when the player takes a flight an active `[P]`-code will also be completed as it is assumed that the player then already had the flight point activated beforehand.
+Getting a new flight point will always complete an active `P`-code even when the player activated a different flight point than specified. Currently no check for the specified hearth location is implemented. Also when the player takes a flight an active `P`-code will also be completed as it is assumed that the player then already had the flight point activated beforehand.
 
 The specified flight point is used for obtaining automatic coordinates for this step (when these were not deactived using `[GG off]`)
 
@@ -220,7 +220,7 @@ _(added in addon version 3.001)_
 
 This can be used to add a button to the side of the guide window to quickly use an item. This can be any usable item such as a quest item, the hearthstone, or even a (specific) health potion.
 
-You need to specify the id of the item to be used.  (You can find the id by looking at the url of the page of the item in any database website; e.g. for the hearthstone this would be 6948.) 
+You need to specify the id of the item to be used.  (You can find the id by looking at the url of the page of the item in any database website; e.g. for the hearthstone this would be 6948.) If the id is `0` no button will be generated. This can be used to disable automatic generation of use item buttons for one step by writing `[UI0-]`.
 
 You can specifiy the text shown for the step. Following the syntax for quests, if omitted the localized name is filled in automatically (e.g. `[UI6948]`) and putting `-` will only show the icon and omit the item name entirely (e.g. `[UI6948-]`).
 
@@ -228,7 +228,7 @@ Some examples:
 
 `Use an [UI5996 Elixir of Water Breathing]`
 
-`Use your [H hearthsone][UI6948-]` (In this case the `[UI]` is not needed and could as well be omitted. It will be generated automatically for any step containing `[H]` as well as for most quest steps involving usable items unless automatic generation is disabled. See [`GI`](#gi-disable-automatic-generation-of-use-item-buttons).)
+`Use your [H hearthsone][UI6948-]` (In this case the `UI` is not needed and could as well be omitted. It will be generated automatically for any step containing `H` as well as for most quest steps involving usable items unless automatic generation is disabled. See [`GI`](#gi-disable-automatic-generation-of-use-item-buttons).)
 
 ### Codes that contain extra information concerning one step of your guide
 
