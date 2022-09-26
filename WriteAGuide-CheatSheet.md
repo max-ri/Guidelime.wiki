@@ -26,10 +26,11 @@
 
 * (In contrast to [class/race/faction/reputation specific guide](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#ga-faction--races--classes--reputations-this-guide-applies-to): `[N]Guide to class quest XY [GA Mage]`)
 
-Latest additions _(added in addon versions 1.045 and 2.001 respectively)_:
+Latest additions _(added in addon versions 1.045, 2.001, and 3.001 respectively)_:
 
 * [Collect item](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#ci-collect-item): `Loot 6 [CI11515,6 Corrupted Soul Shards]`
 
 * [Gain reputation](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#rep-gain-reputation): `Grind on Deadwood until you are Unfriendly with [REP Timbermaw Hold -3000]`
 
+* [Use Item](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#ui-use-item): `Use an [UI5996 Elixir of Water Breathing]`
 
