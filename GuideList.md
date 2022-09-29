@@ -11,6 +11,12 @@
 
 #### Leveling Guides
 
+- [Sego Dungeon Questing](https://www.curseforge.com/wow/addons/guidelime-sego-dungeon-questing)
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
+  - **Level range**: 20-78 
+  - **Author**: Sego
+  - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[Segoitch](https://www.youtube.com/segoitch) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[Segoitch](http://www.twitch.tv/segoitch)
+
 - [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs)   
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
   - **Level range**: 1-80 
