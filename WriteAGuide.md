@@ -62,9 +62,13 @@ Type `[GL off]` at any place in your guide in order to disable the generation of
 
 Type `[GG off]` at any place in your guide in order to disable the generation of waypoint locations (see [`G`](#g-go-to) below) for quest steps `Q` and flight steps `F` and `P`. Per default the addon will try to generate automatic waypoint locations  for all quest steps and also for flight steps (nearest flight point for `F`and specified flight point for `P`). If you want more control over the placement of the waypoints you can disable the automatic generation. But keep in mind that automatic placement of waypoints is disabled whenever one or more waypoint locations are added to the same line using the `G`-code. Therefore if you only want to place the waypoints manually for single steps while keeping the automatic ones for all others you will not want to use `GG off`. Use this only when you want to disable automatically placed additional locations for your whole guide. (Since automatic waypoint locations are usually accurate using `GG off` is not recommended for any guide. It merely exists in order to complement `GL off`.)
 
+#### `GT` Disable automatic generation of target NPC buttons
+
+Type `[GT off]` at any place in your guide in order to disable the generation of use target NPC buttons (see [`TAR`](#tar-target-npc) below) for quest steps `Q`. Per default the addon will try to generate target NPC buttons for quest steps that involve targetable NPCs. If you want more control over the placement of these buttons you can disable the automatic generation. But keep in mind that automatic placement of target NPC buttons is disabled for a step whenever one or more buttons are added to the same line using the `TAR`-code. The automatic placement can also be disabled without adding a button with the code `TAR0-`. Therefore if you only want to place the target NPC buttons manually for single steps while keeping the automatic ones for all other you will not want to use `GT off`. Use this only when you want to disable automatically placed use item buttons for your whole guide.
+
 #### `GI` Disable automatic generation of use item buttons
 
-Type `[GI off]` at any place in your guide in order to disable the generation of use item buttons (see [`UI`](#ui-use-item) below) for quest steps `Q` and hearth steps `H`. Per default the addon will try to generate use item button for quest accept steps for all quests started by an item and for other quest steps involving usable quest items and also for hearth steps for showing a button to use the hearthstone. If you want more control over the placement of these buttons you can disable the automatic generation. But keep in mind that automatic placement of use item buttons is disabled for a step whenever one or more buttons are added to the same line using the `UI`-code. The automatic placement can also be disabled without adding a button with the code `UI0-`. Therefore if you only want to place the use item buttons manually for single steps while keeping the automatic ones for all other you will not want to use `GI off`. Use this only when you want to disable automatically placed use item buttons for your whole guide.
+Type `[GI off]` at any place in your guide in order to disable the generation of use item buttons (see [`UI`](#ui-use-item) below) for quest steps `Q` and hearth steps `H`. Per default the addon will try to generate use item buttons for quest accept steps for all quests started by an item and for other quest steps involving usable quest items and also for hearth steps for showing a button to use the hearthstone. If you want more control over the placement of these buttons you can disable the automatic generation. But keep in mind that automatic placement of use item buttons is disabled for a step whenever one or more buttons are added to the same line using the `UI`-code. The automatic placement can also be disabled without adding a button with the code `UI0-`. Therefore if you only want to place the use item buttons manually for single steps while keeping the automatic ones for all other you will not want to use `GI off`. Use this only when you want to disable automatically placed use item buttons for your whole guide.
 
 ### Codes for steps with automatic completion detection
 
@@ -213,6 +217,20 @@ Example: `[T]Get new skills at your trainer`
 #### `V` Vendor / `R` Repair
 
 Example: `You can [V]sell vendor loot and resupply and [R] repair here`
+
+#### `TAR` Target NPC
+
+_(added in addon version 3.006)_
+
+This can be used to add a button to the side of the guide window to quickly target an NPC. Clicking the button will try to target the specified NPC. A raid marker will also be set on the target to be able to find it quickly (unless this is deactivated in the options).
+
+You need to specify the id of the NPC.  (You can find the id by looking at the url of the page of the NPC in any database website; e.g. for King Varian Wrynn this would be 29611.) If the id is `0` no button will be generated. This can be used to disable automatic generation of use item buttons for one step by writing `[UI0-]`.
+
+You can specifiy the text shown for the step. Following the syntax for quests, if omitted the localized name is filled in automatically (e.g. `[TAR29611]`) and putting `-` will not show any text (e.g. `[TAR29611-]`).
+
+Example:
+
+`Speak to [TAR29611]`
 
 #### `UI` Use Item 
 
