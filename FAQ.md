@@ -6,7 +6,7 @@ _Some of these questions answered here were written a while ago so some can answ
 
 Easiest way to find and intall the addon would be using any addon manager.
 Also you can always download the latest stable release from: https://www.curseforge.com/wow/addons/guidelime
-If you rather want the newest version which can contain new features which are still being developed you can it from:  https://github.com/max-ri/Guidelime (If you are using this version be sure to copy the "Guidelime" folder contained in the "Guidelime-master" folder into your "Addons" folder. Do not rename "Guidelime-master" to "Guidelime".)
+If you rather want the newest version which can contain new features which are still being developed you can it from: https://github.com/max-ri/Guidelime/archive/refs/heads/master.zip (If you are using this version be sure to copy the "Guidelime" folder contained in the "Guidelime-master" folder into your "Addons" folder. Do not rename "Guidelime-master" to "Guidelime".)
 
 #### What is the easiest way to install the addon and guides?
 
