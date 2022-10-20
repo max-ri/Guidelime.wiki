@@ -148,11 +148,15 @@ This has to be followed by the amount needed separated by a comma.
 
 Finally you can specifiy the text shown for the step. Following the syntax for quests, if omitted the localized name is filled in automatically (e.g. `[CI4306,15]`) and putting `-` will only show the icon and omit the item name entirely (e.g. `[CI4306,15-]`).
 
+When the specified amount is zero, the step will only complete when the item is not present in the inventory. This can be used to make the player delete an item.
+
 Some examples:
 
 `Make sure you have 15 [CI4306,15] on your bags before heading to Searing Gorge`
 
 `Loot 6 [CI11515,6 Corrupted Soul Shards]`
+
+`Delete your [CI6948,0 Hearthstone]`
 
 #### `REP` Gain reputation
 
