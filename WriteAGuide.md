@@ -174,6 +174,28 @@ Examples:
 
 `Kill Magram Clan Centaur until they [REP Magram Clan Centaur < -6000 hate you]`
 
+#### `SP` Cast a spell
+
+_(added in addon version 3.013)_
+
+This can be used to add a button to the side of the guide window to cast a specific spell. 
+
+You need to specify the id of the spell to be cast.  (You can find the id by looking at the url of the page of the item in any database website; e.g. Teleport: Stormwind would be 3561.)
+
+You can specifiy the text shown for the step. Following the syntax for quests, if omitted the localized name is filled in automatically (e.g. `[SP3561]`) and putting `-` will only show the icon and omit the item name entirely (e.g. `[SP3561-]`).
+
+The step will be considered completed once the spell has been cast successfully.
+
+Note: A step including a spell will be shown to everybody whether or not they can actually cast the spell. So it would make sense to combine this with `A` to make it only appear for the correct class for instance. When a character does not have the spell the button still be shown but it just will not work.
+
+Note 2: Automatic completion will not work (as expected) with ranked spells. Each rank of a spell has its own id. When specifying the base spell id, the step will only complete when the rank 1 spell was cast. The button on the other hand will always cast the highest rank available. Therefore using `SP` with ranked spells is not advised.
+
+Some examples:
+
+`Teleport to [SP3561Stormwind][A Mage]`
+
+`Return to Ebon Hold with [SP50977Death Gate][A DeathKnight]`
+
 ### Codes for steps with semi automatic completion detection
 
 The next set of steps will also be completed automatically while you play a guide but unlike the previous steps progress on these steps is not detected retroactively. This means that when you load a new guide (or reset the current guide) you might have to mark these as completed manually.
