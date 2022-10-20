@@ -22,7 +22,7 @@
 
 * [Vendor/Repair](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#v-vendor--r-repair): `You can [V]sell vendor loot and resupply and [R]repair here`
 
-* [Class/race/faction/reputation specific line](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#a-faction--races--classes--reputations-this-step-applies-to): `Teleport to Stormwind [A Mage]`
+* [Class/race/faction/reputation specific line](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#a-faction--races--classes--reputations-this-step-applies-to): `Teleport to [SP3561Stormwind][A Mage]`
 
 * (In contrast to [class/race/faction/reputation specific guide](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#ga-faction--races--classes--reputations-this-guide-applies-to): `[N]Guide to class quest XY [GA Mage]`)
 
