@@ -192,8 +192,12 @@
 
 #### Other Guides
 
+- [GD's Guides to WOTLK](https://www.curseforge.com/wow/addons/guidelime-guides-wotlk-classic-quests-achievements)
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
+  - **Author**: GideonDelta
+  - **Description**: GD's Guides to WOTLK are an actively developed collection of guides intended to help players complete achievements, unlock dungeon quests, level mining and herbalism, and more in Wrath of the Lich King Classic. Currently featured: Hallow's End - Tricks and Treats of Azeroth
+
 - [General Achievements in Wrath Prepatch](https://www.curseforge.com/wow/addons/guidelime-general-achievements-in-prepatch)
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
   - **Author**: Sambuko
   - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
-
