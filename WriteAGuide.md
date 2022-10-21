@@ -294,7 +294,7 @@ Examples:
 
 `Accept [QA3109 Encrypted Rune][A Dwarf,Rogue]` (This actually is the same as just `Accept [QA3109 Encrypted Rune]`)
 
-`In the troll cave keep left until you find and kill Grik'nir the Cold for [QC218 The Stolen Journal][A Warrior,Mage,Hunter,Rogue,Priest,Paladin]` (In the demo guide this step does not show up for warlocks because warlocks need to kill other mobs in that cave for their class quest)
+`In the troll cave keep left until you find and kill Grik'nir the Cold for [QC218 The Stolen Journal][A Warrior,Mage,Hunter,Rogue,Priest,Paladin]` (Warlocks take a different path in the cave as they are doing a class quest at the same time.)
 
 `[G41.71,38.64 Shattrath City]Take the elevator to Aldor Rise [A Aldor]`
 
