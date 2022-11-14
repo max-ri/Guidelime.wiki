@@ -32,21 +32,25 @@ Example: `[D My personal guide to the *gnome/dwarf* starting zone \\https://gith
 
 Whenever this is set and a player finishes your guide the user can proceed with the guide named here with only one click. So if you are writing a series of guides this should be used to connect one guide of the series with the next.
 
-Only guides selectable by the current player are listed as a possible choice. See the description of [`GA`](#ga-faction--races--classes--reputations-this-guide-applies-to) below.
+Only guides selectable by the current player are listed as a possible choice. See the description of [`GA`](#ga-faction--races--classes--reputations--skills--spells-this-guide-applies-to) below.
 
 If a guide contains multiple `NX` codes for selectable guides, different routes are offered as alternatives. A link to each guide is presented.
 
 Example: `[NX 6-12 Dun Morogh]`
 
-#### `GA` Faction / races / classes / reputations this guide applies to
+#### `GA` Faction / races / classes / reputations / skills / spells this guide applies to
 
-_(support for reputations added in addon version 2.001)_
+_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015)_
 
-Here you can set what players will be seeing your guide in the guides list. You can put any combination of a faction, races, classes, or reputations here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For guides for the starting zones you would put the respective races here. Later guides would only specify the faction. Maybe you are writing a guide only for a specific class? (Maybe for one of the lengthy class quest chains?) You can then put that class here and only players of that class will be able to see and select this guide.
+Here you can set what players will be seeing your guide in the guides list. You can put any combination of a faction, races, classes, reputations, skills, or even spells here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For guides for the starting zones you would put the respective races here. Later guides would only specify the faction. Maybe you are writing a guide only for a specific class? (Maybe for one of the lengthy class quest chains?) You can then put that class here and only players of that class will be able to see and select this guide.
 
-If only a part of your guide applies to certain players, e.g. a guide for a zone also contains class specific quests, then you will not want to use `GA` since this would make the whole guide selectable to certain players only. For details on how to make parts of the guide apply to certain players only see the description of [`A`](#a-faction--races--classes--reputations-this-step-applies-to) below.
+If only a part of your guide applies to certain players, e.g. a guide for a zone also contains class specific quests, then you will not want to use `GA` since this would make the whole guide selectable to certain players only. For details on how to make parts of the guide apply to certain players only see the description of [`A`](#a-faction--races--classes--reputations--skills--spells-this-step-applies-to) below.
 
-When a reputation name is given, the guide is only selectable when the player has reached a certain reputation with the given faction. (An example could be having two separate guides for a zone such as Shadowmoon Valley for players who chose Aldor vs Scryers.) The reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = Neutral). The number can be prepended with a '<' to specify that the value should be below the given value. If no value is specified the default is 3000 which means the player has to have a Friendly standing. For the details on specifying reputations see the description of [`REP`](#rep-gain-reputation) below.
+When a reputation name is given, the guide is only selectable when the player has reached a certain reputation with the given faction. (An example could be having two separate guides for a zone such as Shadowmoon Valley for players who chose Aldor vs Scryers.) The reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = Neutral). The number can be prepended with a `<` to specify that the current value should be below the given value. If no value is specified the default is 3000 which means the player has to have a Friendly standing. For the details on specifying reputations see the description of [`REP`](#rep-gain-reputation) below.
+
+When a skill name is given, the guide is only selectable when the player has reached a certain level in the given skill. (Examples could be profession guides that would only be shown to players that have picked up that profession.) The skill name may be followed by a positive number which specifies how many points a player has to have gained in that skill. The number can be prepended with a `<` to specify that the current value should be below the given value. If no value is specified the default is 1 which means the player has to have the skill.
+
+When a spell name is given, the guide is only selectable when the player has learned the given spell. (An example could be a guide that requires flying in Northrend and therefore be shown to players that have learned Cold Weather Flying.) The spell name may be followed by a positive number which specifies the rank of the spell the player has to have learned. The number can be prepended with a `<` to specify that the current rank should be below the given value. If no value is specified the default is 1 which means the player has to have the spell. Instead of a spell name you can also write `SP` followed by the numeric spell id.
 
 Examples: 
 
@@ -166,7 +170,7 @@ This step gets completed automatically as soon as the player reaches a certain a
 
 You have to specify the name of a faction. Names are case-insensitive and can contain spaces (use English names). You can leave out the leading 'The' and apostrophes. For a list of possible faction names see e.g. [https://wowpedia.fandom.com/wiki/FactionID](https://wowpedia.fandom.com/wiki/FactionID).
 
-The reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = Neutral). The number can be prepended with a '<' to specify that the value should be below the given value. If no value is specified the default is 3000 which means the player has to have a Friendly standing.
+The reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = Neutral). The number can be prepended with a '<' to specify that the current value should be below the given value. If no value is specified the default is 3000 which means the player has to have a Friendly standing.
 
 The value you have to specify here is the total number of points the player has increased or decreased from Neutral reputation. A Friendly standing is achieved at 3000 points, Honored at 9000 (3000 for Friendly plus an additional 6000), Revered at 21000, and Exalted at 42000. Standings below Neutral are specified with negative values: Unfriendly from 0 to -3000, Hostile from -3000 to -6000, and Hated below -6000. In order to specify that the bar towards the next standing should have reached a certain value you would choose the total number of points accordingly, e.g. having filled the bar from Honored to Revered half way (showing in game as 6000/12000 Honored) is represented by a value of 15000. (This is also explained e.g. at [https://wowpedia.fandom.com/wiki/API_GetFactionInfo](https://wowpedia.fandom.com/wiki/API_GetFactionInfo).)
 
@@ -178,25 +182,63 @@ Examples:
 
 `Kill Magram Clan Centaur until they [REP Magram Clan Centaur < -6000 hate you]`
 
+#### `SK` Leveling up a skill
+
+_(added in addon version 3.015)_
+
+This step gets completed automatically as soon as the player reaches a certain level in a given skill.
+
+You have to specify the name of a skill. Names are case-insensitive and can contain spaces (use English names).
+
+The skill name may be followed by a positive number which specifies how many points a player has to have in that skill. If no value is specified the default is 1 which means the player has to have the skill.
+
+Finally you can specifiy the text shown for the step. Again following the syntax for quests, if omitted the localized reputation name is filled in automatically and putting `-` will not show any text.
+
+Examples:
+
+`Level up to [SK Tailoring 45] 45 skill with [SP 2963]. (Craft at least 90 [CI 2996,90])`
+
+#### `LE` Learn a spell or a skill
+
+_(added in addon version 3.015)_
+
+This step gets completed automatically as soon as the player learns a certain spell or certain level in a given skill at a trainer.
+
+You have to specify the name of a skill or spell. Names are case-insensitive and can contain spaces (use English names). Instead of a spell name you can also write `SP` followed by the numeric spell id.
+
+The spell or skill may be followed by a positive number which specifies the rank the player has to have in the spell respectively what the maximum number of skill points the player has to have learned. If no value is specified the default is 1 which means the player has to have the spell or skill.
+
+Finally you can specifiy the text shown for the step. Again following the syntax for quests, if omitted the localized name is filled in automatically and putting `-` will not show any text.
+
+Examples:
+
+`Train [LE Tailoring] at [TAR 1346].`
+
+`Learn [SP ColdWeatherFlying].`
+
+`Learn [LE Tailoring 125 Journeyman Tailoring][TAR 1346-].`
+
 #### `SP` Cast a spell
 
 _(added in addon version 3.013)_
 
 This can be used to add a button to the side of the guide window to cast a specific spell. 
 
-You need to specify the id of the spell to be cast.  (You can find the id by looking at the url of the page of the item in any database website; e.g. Teleport: Stormwind would be 3561.)
+You need to specify either the id or the (English) name of the spell to be cast.  (You can find the id by looking at the url of the page of the item in any database website; e.g. Teleport: Stormwind would be 3561.) As the numeric id is unique it is the most reliable way to refer to a spell. Using the name of the spell might not work in every case. (All 'default' spells learned from a trainer should be supported.)
 
-You can specifiy the text shown for the step. Following the syntax for quests, if omitted the localized name is filled in automatically (e.g. `[SP3561]`) and putting `-` will only show the icon and omit the item name entirely (e.g. `[SP3561-]`).
+You can specify the text shown for the step. Following the syntax for quests, if omitted the localized name is filled in automatically (e.g. `[SP3561]`) and putting `-` will only show the icon and omit the item name entirely (e.g. `[SP3561-]`).
 
 The step will be considered completed once the spell has been cast successfully.
 
 Note: A step including a spell will be shown to everybody whether or not they can actually cast the spell. So it would make sense to combine this with `A` to make it only appear for the correct class for instance. When a character does not have the spell the button still be shown but it just will not work.
 
-Note 2: Automatic completion will not work (as expected) with ranked spells. Each rank of a spell has its own id. When specifying the base spell id, the step will only complete when the rank 1 spell was cast. The button on the other hand will always cast the highest rank available. Therefore using `SP` with ranked spells is not advised.
+Note 2: Automatic completion does not work with ranked spells. Each rank of a spell has its own id. When specifying the base spell id, the step will only complete when the rank 1 spell was cast. The button on the other hand will always cast the highest rank available.
 
 Some examples:
 
 `Teleport to [SP3561Stormwind][A Mage]`
+
+`Teleport to [SP TeleportStormwind Stormwind][A Mage]`
 
 `Return to Ebon Hold with [SP50977Death Gate][A DeathKnight]`
 
@@ -276,19 +318,23 @@ Some examples:
 
 ### Codes that contain extra information concerning one step of your guide
 
-#### `A` Faction / races / classes / reputations this step applies to
+#### `A` Faction / races / classes / reputations / skills / spells this step applies to
 
-_(support for reputations added in addon version 2.001)_
+_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015)_
 
-Similar to [`GA`](#ga-faction--races--classes--reputations-this-guide-applies-to) you can set to which players one step of your guide applies. Again you can put any combination of a faction, races, classes, or reputations here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For players that do not meet the criteria the whole line of the guide will not show up. 
+Similar to [`GA`](#ga-faction--races--classes--reputations--skills--spells-this-guide-applies-to) you can set to which players one step of your guide applies. Again you can put any combination of a faction, races, classes, reputations, skills, or spells here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For players that do not meet the criteria the whole line of the guide will not show up. 
 
 When steps address class-/race-/reputation-specific quests technically you are not required to use the `A`-code since the addon would detect that and not show the whole line in any way. But for making it easier for you to read your guide you might still want to specify it.
 
-Sometimes it might be required to have some lines only show up for certain races / classes / reputations even if no race-/class-/reputation-quests are addressed directly. E.g. certain races might not be required to run and pick up a new flight point but can fly instead since they will have to have come that way earlier anyway. Or when the guide does address a class quest this might change the way or the order other quests are done since the player takes a different route.
+Sometimes it might be required to have some lines only show up for certain races / classes / reputations even if no race-/class-/reputation-quests are addressed directly. E.g. certain races might not be required to run and pick up a new flight point but can fly instead since they will have to have come that way earlier anyway. Or when the guide does address a class quest this might change the way or the order other quests are done since the player takes a different route. Also directions might differ depending on whether the player is able to use flying mounts. This can be addressed by showing certain steps when the riding skill is high enough or not high enough (in order to fly in Outland) or whether or not the spell Cold Weather Flying has been learned (for flying in Northrend).
 
-When a reputation name is given, as with [`GA`](#ga-faction--races--classes--reputations-this-guide-applies-to) the reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = Neutral). The number can be prepended with a '<' to specify that the value should be below the given value. If no value is specified the default is 3000 which means the player has to have a Friendly standing. For the details on specifying reputations see the description of [`REP`](#rep-gain-reputation) above.
+When a reputation name is given, as with [`GA`](#ga-faction--races--classes--reputations--skills--spells-this-guide-applies-to) the reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = Neutral). The number can be prepended with a '<' to specify that the current value should be below the given value. If no value is specified the default is 3000 which means the player has to have a Friendly standing. For the details on specifying reputations see the description of [`REP`](#rep-gain-reputation) above.
 
-Note that using the `A` tag with a reputation is not the intended way to mark a step in which you expect the player to actively gain a certain reputation e.g. by grinding mobs. If you were to use it this way the step would disappear rather than be marked as completed. Use [`REP`](#rep-gain-reputation) instead. This tag can be used when certain steps of your guide do not apply to players having chosen a certain faction e.g. Aldor vs Scryers. When a large portion of your guide is only available to players that have chosen a certain reputation you might consider splitting your guide into separate parts and use [`GA`](#ga-faction--races--classes--reputations-this-guide-applies-to) for each part.
+When a skill name is given, it may be followed by a positive number which specifies how many points a player has to have gained in that skill. The number can be prepended with a '<' to specify that the current value should be below the given value. If no value is specified the default is 1 which means the player has to have the skill.
+
+When a spell name is given, it may be followed by a positive number which specifies the rank of the spell the player has to have learned. The number can be prepended with a '<' to specify that the current rank should be below the given value. If no value is specified the default is 1 which means the player has to have the spell. Instead of a spell name you can also write `SP` followed by the numeric spell id.
+
+Note that using the `A` tag with a reputation, skill, or spell is not the intended way to mark a step in which you expect the player to actively gain a certain reputation e.g. by grinding mobs, leveling up a skill, or learning a skill or spell from a trainer. If you were to use it this way the step would disappear rather than be marked as completed. For reputations use [`REP`](#rep-gain-reputation) instead. This tag can be used when certain steps of your guide do not apply to players having chosen a certain faction e.g. Aldor vs Scryers. When a large portion of your guide is only available to players that have chosen a certain reputation you might consider splitting your guide into separate parts and use [`GA`](#ga-faction--races--classes--reputations--skills--spells-this-guide-applies-to) for each part. For leveling up a skill use [`SK`](#sk-leveling-up-a-skill). For learning a skill or spell from a trainer use [`LE`](#le-learn-a-skill-or-a-spell).
 
 Examples:
 
@@ -297,6 +343,22 @@ Examples:
 `In the troll cave keep left until you find and kill Grik'nir the Cold for [QC218 The Stolen Journal][A Warrior,Mage,Hunter,Rogue,Priest,Paladin]` (Warlocks take a different path in the cave as they are doing a class quest at the same time.)
 
 `[G41.71,38.64 Shattrath City]Take the elevator to Aldor Rise [A Aldor]`
+
+`[A Riding 225]` This will showing a step only for someone who has Artisan riding and therefore can fly in Outland.
+
+`[A Riding <255]` Shows only for a player who can not fly in Outland.
+
+`[A Tailoring]` Shows for tailors only.
+
+`[A TeleportStormwind]` Shows for a mage that has learned to teleport to Stormwind.
+
+`[A SP3561]` The same as before but using the spell id instead.
+
+`[A TeleportStormwind<1]` Shows for a mage who does not have Teleport Stormwind yet, so you could show them another way to get there.
+
+`[A ColdWeatherFlying]` Shows for a player who can fly in Northrend.
+
+`[A ColdWeatherFlying<1]` Shows for a player who can not fly in Northrend.
 
 #### `O` optional
 
