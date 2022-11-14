@@ -22,18 +22,24 @@
 
 * [Vendor/Repair](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#v-vendor--r-repair): `You can [V]sell vendor loot and resupply and [R]repair here`
 
-* [Class/race/faction/reputation specific line](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#a-faction--races--classes--reputations-this-step-applies-to): `Teleport to [SP3561Stormwind][A Mage]`
+* [Class/race/faction/reputation/skill/spell specific line](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#a-faction--races--classes--reputations--skills--spells-this-step-applies-to): `Teleport to [SP3561Stormwind][A Mage]`
 
-* (In contrast to [class/race/faction/reputation specific guide](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#ga-faction--races--classes--reputations-this-guide-applies-to): `[N]Guide to class quest XY [GA Mage]`)
-
-Latest additions _(added in addon versions 1.045, 2.001, 3.001, 3.006, and 3.013 respectively)_:
+* (In contrast to [class/race/faction/reputation specific guide](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#ga-faction--races--classes--reputations--skils--spells-this-guide-applies-to): `[N]Guide to class quest XY [GA Mage]`)
 
 * [Collect item](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#ci-collect-item): `Loot 6 [CI11515,6 Corrupted Soul Shards]`
 
+Added in TBC:
+
 * [Gain reputation](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#rep-gain-reputation): `Grind on Deadwood until you are Unfriendly with [REP Timbermaw Hold -3000]`
+
+Added in WOTLK:
 
 * [Use item](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#ui-use-item): `Use an [UI5996 Elixir of Water Breathing]`
 
 * [Target NPC](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#tar-target-npc): `Speak to [TAR29611 King Varian Wrynn]`
 
 * [Cast a spell](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#sp-cast-a-spell): `Teleport to [SP3561Stormwind][A Mage]`
+
+* [Level a skill](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#sk-leveling-up-a-skill):  `Level up to [SK Tailoring 45] 45 skill with [SP 2963]. (Craft at least 90 [CI 2996,90])`
+
+* [Learn a spell or skill](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#le-learn-a-spell-or-a-skill): `Train [LE Tailoring 125 Journeyman Tailoring]` 
