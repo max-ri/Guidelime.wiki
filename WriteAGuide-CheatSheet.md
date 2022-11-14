@@ -24,7 +24,7 @@
 
 * [Class/race/faction/reputation/skill/spell specific line](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#a-faction--races--classes--reputations--skills--spells-this-step-applies-to): `Teleport to [SP3561Stormwind][A Mage]`
 
-* (In contrast to [class/race/faction/reputation specific guide](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#ga-faction--races--classes--reputations--skils--spells-this-guide-applies-to): `[N]Guide to class quest XY [GA Mage]`)
+* (In contrast to [class/race/faction/reputation/skill/spell specific guide](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#ga-faction--races--classes--reputations--skills--spells-this-guide-applies-to): `[N]Guide to class quest XY [GA Mage]`)
 
 * [Collect item](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#ci-collect-item): `Loot 6 [CI11515,6 Corrupted Soul Shards]`
 
