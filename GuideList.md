@@ -114,6 +114,13 @@
 
 #### Leveling Guides
 
+- [Diablo 1-80 Mage Speedleveling](https://www.curseforge.com/wow/addons/guidelime_diablo-1-80-mage-speedleveling) 
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120"> 
+  - **Level range**: 1-80 
+  - **Author**: Diablo
+  - **Description**: A complete selfmade guide to speedrun leveling 1-80 as horde mage most likely by doing AoE Grind. It include grinding engineer & first aid to 400. 1-14 part is done only for troll at the moment.
+  - **See also**: <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [Diablo's Server](https://discord.gg/FtmKYxbqB9)
+
 - [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs) 
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120"> 
   - **Level range**: 1-80 
