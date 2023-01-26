@@ -99,6 +99,11 @@
   - **Author**: Sambuko
   - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
 
+- [Lunar Festival Elders Guide](https://www.curseforge.com/wow/addons/guidelime-lunar-festival-elders-guide)
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">  
+  - **Author**: Dieck
+  - **Description**: Guide for the Lunar Festival Elders in Eastern Kingdoms, Kalimdor, Northrend and Dungeons (for WotLK classic)
+
 - [KaraAtta](https://www.curseforge.com/wow/addons/guidelime_karaatta)
   - <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65">  
   - **Author**: Arsinite
@@ -108,7 +113,6 @@
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80">
   - **Author**: Anschuna
   - **Description**: The guide is intended to help you keep track of which dungeon quest lines need to be completed before visiting a dungeon
-
 
 ### Horde
 
@@ -202,3 +206,8 @@
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">
   - **Author**: Sambuko
   - **Description**: This guide is just step by step path that allow to get 25 Drinks, 50 Food, all known Tabards, Vendor Pets, Vendor Mounts, Read Azeroth Books, love and kill Critters in prepatch.
+
+- [Lunar Festival Elders Guide](https://www.curseforge.com/wow/addons/guidelime-lunar-festival-elders-guide)
+  - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120">  
+  - **Author**: Dieck
+  - **Description**: Guide for the Lunar Festival Elders in Eastern Kingdoms, Kalimdor, Northrend and Dungeons (for WotLK classic)
