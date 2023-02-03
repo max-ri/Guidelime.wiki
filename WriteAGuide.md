@@ -320,9 +320,13 @@ Some examples:
 
 #### `A` Faction / races / classes / reputations / skills / spells this step applies to
 
-_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015)_
+_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015 / support for item possession added in version 3.022)_
 
-Similar to [`GA`](#ga-faction--races--classes--reputations--skills--spells-this-guide-applies-to) you can set to which players one step of your guide applies. Again you can put any combination of a faction, races, classes, reputations, skills, or spells here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For players that do not meet the criteria the whole line of the guide will not show up. 
+Similar to [`GA`](#ga-faction--races--classes--reputations--skills--spells-this-guide-applies-to) you can set to which players one step of your guide applies. Again you can put any combination of a faction, races, classes, reputations, skills, or spells here, separated by commas. 
+
+It is also possible to only show a step whether or not the player has a certain item (e.g. a key) in his bags. This is done by adding `IT` followed by the id of the item and optionally `<` for not having the item, and an amount (see examples below). 
+
+Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For players that do not meet the criteria the whole line of the guide will not show up. 
 
 When steps address class-/race-/reputation-specific quests technically you are not required to use the `A`-code since the addon would detect that and not show the whole line in any way. But for making it easier for you to read your guide you might still want to specify it.
 
@@ -359,6 +363,10 @@ Examples:
 `[A ColdWeatherFlying]` Shows for a player who can fly in Northrend.
 
 `[A ColdWeatherFlying<1]` Shows for a player who can not fly in Northrend.
+
+`[A IT12382]` Shows for a player who can use the back entrance of Stratholme.
+
+`[A IT12382<1]` Shows for a player who cannot use the back entrance of Stratholme.
 
 #### `O` optional
 
