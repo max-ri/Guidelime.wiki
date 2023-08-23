@@ -214,7 +214,7 @@ Examples:
 
 `Train [LE Tailoring] at [TAR 1346].`
 
-`Learn [SP ColdWeatherFlying].`
+`Learn [LE ColdWeatherFlying].`
 
 `Learn [LE Tailoring 125 Journeyman Tailoring][TAR 1346-].`
 
