@@ -14,13 +14,13 @@
 
 * [Fly](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#f-take-a-flight): `Fly to [F Thelsamar]`
 
-* [Visit trainer](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#t-visit-trainer): `[T]Get new skills at your trainer`
+* [Visit trainer](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#t-visit-trainer): `[T]Get new skills from [TAR 916Solm Hargrin][A Rogue]`
 
 * [Set hearthstone](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#s-set-hearthstone): `Set hearth in [S Goldshire]`
 
 * [Get flight point](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#p-get-a-new-flight-point): `Activate the flight point in [P Thelsamar]`
 
-* [Vendor/Repair](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#v-vendor--r-repair): `You can [V]sell vendor loot and resupply and [R]repair here`
+* [Vendor/Repair](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#v-vendor--r-repair): `You can [V]sell vendor loot and resupply and [R]repair at [TAR 945Rybrad Coldbank]`
 
 * [Class/race/faction/reputation/skill/spell specific line](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#a-faction--races--classes--reputations--skills--spells-this-step-applies-to): `Teleport to [SP3561Stormwind][A Mage]`
 
