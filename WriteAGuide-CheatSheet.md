@@ -42,4 +42,4 @@ Added in WOTLK:
 
 * [Level a skill](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#sk-leveling-up-a-skill):  `Level up to [SK Tailoring 45] 45 skill with [SP 2963]. (Craft at least 90 [CI 2996,90])`
 
-* [Learn a spell or skill](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#le-learn-a-spell-or-a-skill): `Train [LE Tailoring 125 Journeyman Tailoring]` 
+* [Learn a spell or skill](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#le-learn-a-spell-or-a-skill): `Learn [LE Tailoring 125 Journeyman Tailoring] from [TAR 5153Jormund Stonebrow]` 
