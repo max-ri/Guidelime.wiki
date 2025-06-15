@@ -274,17 +274,27 @@ The specified flight point is used for obtaining automatic coordinates for this 
 
 Example: `Activate the flight point in [P Thelsamar]`
 
-### Other codes for steps without automatic completion detection
-
-All of the following steps do not (yet) have automatic detection built in. The player will have to manually click on the checkbox in order to confirm he has done what is asked for, so that the step disappears from his list. Basically all these codes do is add a nice icon to the step text. If none of the icons fit you can also just not use any code on a line and it will also be considered as a step the player has to check off manually.
-
 #### `T` Visit trainer
 
 Example: `[T]Get new skills at your trainer`
 
-#### `V` Vendor / `R` Repair
+This will be marked as completed whenever the player visits a trainer.
 
-Example: `You can [V]sell vendor loot and resupply and [R] repair here`
+#### `V` Vendor
+
+Example: `You can [V]sell vendor loot and resupply here`
+
+This will be marked as completed whenever the player visits a vendor.
+
+#### `R` Repair
+
+Example: `You can [R] repair here`
+
+This will be marked as completed whenever the player visits a vendor which can repair items.
+
+### Other codes for steps without automatic completion detection
+
+All of the following steps do not (yet) have automatic detection built in. The player will have to manually click on the checkbox in order to confirm he has done what is asked for, so that the step disappears from his list. There can also be no code at all on a line of a guide. This will just be shown as a line of text and it will also be considered as a step the player has to check off manually.
 
 #### `TAR` Target NPC
 
