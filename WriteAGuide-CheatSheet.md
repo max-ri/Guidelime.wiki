@@ -20,7 +20,7 @@
 
 * [Get flight point](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#p-get-a-new-flight-point): `Activate the flight point in [P Thelsamar]`
 
-* [Vendor/Repair](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#v-vendor--r-repair): `You can [V]sell vendor loot and resupply and [R]repair at [TAR 945Rybrad Coldbank]`
+* [Vendor](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#v-vendor)/[Repair](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#r-repair): `You can [V]sell vendor loot and resupply and [R]repair at [TAR 945Rybrad Coldbank]`
 
 * [Class/race/faction/reputation/skill/spell specific line](https://github.com/max-ri/Guidelime/wiki/WriteAGuide#a-faction--races--classes--reputations--skills--spells-this-step-applies-to): `Teleport to [SP3561Stormwind][A Mage]`
 
