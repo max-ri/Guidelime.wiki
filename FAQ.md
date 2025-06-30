@@ -56,29 +56,23 @@ Once you have your guide in its own addon you can put that in a zip file an shar
 
 You can put donations links for example on your curseforge page, but not into the guide itself. If you do you risk the addon getting reported. Read here for more infomation: https://us.battle.net/forums/en/wow/topic/1021053914 (I know not the newest link but I guess it would still apply.)
 
-### THE BURNING CRUSADE CLASSIC ###
+### EXPANSION CONTENT ###
 
-#### Is Guidelime available for Burning Crusade Classic? Are there any guides for Draenei, Blood Elf, Outland? ####
+#### Is Guidelime available for Burning Crusade Classic? Wrath / Cataclysm / Mists of Pandaria? Are there any guides for Draenei, Blood Elf, Death Knights, Monks, Outland, Northrend, Pandaria, etc.? ####
 
-Yes! The addon is fully compatible with TBC and even contains a couple of new features. There are guides available for Alliance and Horde for leveling up to 70.
+Yes! The addon is fully compatible with all expansion content and even contains a couple of new features. There are guides available for Alliance and Horde for leveling up to 90.
 
-### WRATH OF THE LICH KING CLASSIC ###
+#### Do I need a separate version of the addon for expansion content / Classic era? ####
 
-#### What about Wrath of the Lich King? Are there guides too? ####
-
-Yes! The addon is fully compatible with Wrath as well. There is a guide available for Alliance and Horde for leveling from 1-80 including the Death Knight starting zone and Northrend.
-
-#### Do I need a separate version of the addon for WOTLK / Classic era? ####
-
-Yes, when installing the addon please check that you are having the correct download for your game version.
+No, there is one version of the addon which supports all flavors of World of Warcraft Classic.
 
 #### Guidelime says I have to install 'Questie'. Apparently it requires another addon. Is this correct? This has not been the case in the past. ####
 
-Yes, in order to use Guidelime for WOTLK you will need to install Questie as well. (You can use any addon manager to install it or download it from https://www.curseforge.com/wow/addons/questie.)
-If you are playing on Classic era you can run Guidelime without another addon as you might have been used to. In TBC and Wrath when loading a guide that contains any new quest you will see a message telling you to install 'Questie'.
+Yes, in order to use Guidelime for anything except Classic era you will need to install Questie as well. (You can use any addon manager to install it or download it from https://www.curseforge.com/wow/addons/questie.)
+If you are playing on Classic era you can run Guidelime without another addon as you might have been used to. When loading a guide that contains any quest from expansion content you will see a message telling you to install 'Questie'.
 
 #### But why?? I'm using Guidelime so I do not have to use Questie. ####
 
-Questie is used as a quest database. It provides a lot of important data to Guidelime such as locations of npcs and mob spawns, also quest prerequisites, and localized names. Collecting and maintaining this data is a huge amount of work and we are thankful to be able to access it. Without this data WOTLK/TBC guides could not be used at all. A great advantage of relying on the database provided by another addon instead of the static internal database which was used for Classic is also that they get regular updates. So in case there should be errors in the data these will likely get fixed soon.
+Questie is used as a quest database. It provides a lot of important data to Guidelime such as locations of NPCs and mob spawns, also quest prerequisites, and localized names. Collecting and maintaining this data is a huge amount of work and we are thankful to be able to access it. Without this data guides for expansion content could not be used at all. A great advantage of relying on the database provided by another addon instead of the static internal database which was used for Classic era is also that they get regular updates. So in case there should be errors in the data these will likely get fixed soon.
 
 If you do not like Questie cluttering your map with exclamation and question marks and mob spawn locations just press "Hide Questie". Since Guidelime will show all the positions relevant for your current guide step this is very much recommended. 
