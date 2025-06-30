@@ -13,7 +13,7 @@
 
 - [TUGs - The Ultimate (Leveling) Guides](https://www.curseforge.com/wow/addons/guidelime_tugs)   
   - **Expansions**: <img src="https://user-images.githubusercontent.com/51713394/186383418-571a1274-27ea-4cc9-8839-a34b7eeebe11.png" height="12" width="80"> <img src="https://user-images.githubusercontent.com/51713394/118608965-92d27c00-b7ba-11eb-8485-824046e0ae03.jpg" height="25" width="65"> <img src="https://user-images.githubusercontent.com/51713394/186384183-4be32d6d-f594-44f9-b1a6-c9801870bfc0.png" height="25" width="120"><img src="https://github.com/max-ri/Guidelime/assets/51713394/eb618598-6169-4d56-a174-d28a2a996f50" height="25"> <img src="https://github.com/user-attachments/assets/0a5e400e-2e6c-4d3e-9c47-2a46b5239a83" height="25">
-  - **Level range**: 1-80 (Classic - Wrath) / 1-30 and 80-85 (Cataclysm)
+  - **Level range**: 1-90 (levels 30-60 are still missing for the revamped Cataclysm zones but this will follow soon)
   - **Author**: TUGs - The Unprofessional Gamer
   - **See also**: ![](https://s.ytimg.com/yts/img/favicon-vfl8qSV2F.ico)[TUGs](https://www.youtube.com/user/HydroxXTV) ![](https://user-images.githubusercontent.com/51713394/62934366-a7533a80-bdc4-11e9-8784-a862a8111ef5.png)[TUGs](https://www.twitch.tv/theunprofessionalgamertv) <img src="https://discordapp.com/assets/07dca80a102d4149e9736d4b162cff6f.ico" height="16" width="16"> [TUGs](https://discord.gg/h4MfuVf)
 
