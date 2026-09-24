@@ -38,9 +38,9 @@ If a guide contains multiple `NX` codes for selectable guides, different routes 
 
 Example: `[NX 6-12 Dun Morogh]`
 
-#### `GA` Faction / races / classes / reputations / skills / spells this guide applies to
+#### `GA` Faction / races / classes / reputations / skills / spells / game flavors this guide applies to
 
-_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015)_
+_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015 / support for game flavors added in 6.000)_
 
 Here you can set what players will be seeing your guide in the guides list. You can put any combination of a faction, races, classes, reputations, skills, or even spells here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For guides for the starting zones you would put the respective races here. Later guides would only specify the faction. Maybe you are writing a guide only for a specific class? (Maybe for one of the lengthy class quest chains?) You can then put that class here and only players of that class will be able to see and select this guide.
 
@@ -51,6 +51,9 @@ When a reputation name is given, the guide is only selectable when the player ha
 When a skill name is given, the guide is only selectable when the player has reached a certain level in the given skill. (Examples could be profession guides that would only be shown to players that have picked up that profession.) The skill name may be followed by a positive number which specifies how many points a player has to have gained in that skill. The number can be prepended with a `<` to specify that the current value should be below the given value. If no value is specified the default is 1 which means the player has to have the skill.
 
 When a spell name is given, the guide is only selectable when the player has learned the given spell. (An example could be a guide that requires flying in Northrend and therefore be shown to players that have learned Cold Weather Flying.) The spell name may be followed by a positive number which specifies the rank of the spell the player has to have learned. The number can be prepended with a `<` to specify that the current rank should be below the given value. If no value is specified the default is 1 which means the player has to have the spell. Instead of a spell name you can also write `SP` followed by the numeric spell id.
+
+It is also possible to name game flavors the guide is written for. While selecting what guide files should be loaded for each game version is also possible by putting only the relevant file names into the specific toc-file, this provides another method to do so.
+For the possible names for game flavors see below [`A`](#a-faction-races-classes-reputations-skills-spells-game-flavors-this-step-applies-to).
 
 Examples: 
 
@@ -328,9 +331,9 @@ Some examples:
 
 ### Codes that contain extra information concerning one step of your guide
 
-#### `A` Faction / races / classes / reputations / skills / spells this step applies to
+#### `A` Faction / races / classes / reputations / skills / spells / game flavors this step applies to
 
-_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015 / support for item possession added in version 3.022)_
+_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015 / support for item possession added in version 3.022 / support for game flavors added in 6.000)_
 
 Similar to [`GA`](#ga-faction--races--classes--reputations--skills--spells-this-guide-applies-to) you can set to which players one step of your guide applies. Again you can put any combination of a faction, races, classes, reputations, skills, or spells here, separated by commas. 
 
@@ -349,6 +352,14 @@ When a skill name is given, it may be followed by a positive number which specif
 When a spell name is given, it may be followed by a positive number which specifies the rank of the spell the player has to have learned. The number can be prepended with a '<' to specify that the current rank should be below the given value. If no value is specified the default is 1 which means the player has to have the spell. Instead of a spell name you can also write `SP` followed by the numeric spell id.
 
 Note that using the `A` tag with a reputation, skill, or spell is not the intended way to mark a step in which you expect the player to actively gain a certain reputation e.g. by grinding mobs, leveling up a skill, or learning a skill or spell from a trainer. If you were to use it this way the step would disappear rather than be marked as completed. For reputations use [`REP`](#rep-gain-reputation) instead. This tag can be used when certain steps of your guide do not apply to players having chosen a certain faction e.g. Aldor vs Scryers. When a large portion of your guide is only available to players that have chosen a certain reputation you might consider splitting your guide into separate parts and use [`GA`](#ga-faction--races--classes--reputations--skills--spells-this-guide-applies-to) for each part. For leveling up a skill use [`SK`](#sk-leveling-up-a-skill). For learning a skill or spell from a trainer use [`LE`](#le-learn-a-spell-or-a-skill).
+
+It is also possible to name game flavors for which the current line will be shown. To indicate to the player that this part is specific to the current game version a small icon is shown. You can currently pick one or more of the following game flavors (case-insensitive, comma separated):
+* `Classic` (can also be specified as `Classic Era` or `Vanilla`)
+* `TBC`
+* `WOTLK` (or `Wrath`)
+* `Cataclysm` (or `Cata`)
+* `Mists` (or `MOP`)
+* `Forever`
 
 Examples:
 
@@ -377,6 +388,8 @@ Examples:
 `[A IT12382]` Shows for a player who can use the back entrance of Stratholme.
 
 `[A IT12382<1]` Shows for a player who cannot use the back entrance of Stratholme.
+
+`[A Forever] Consider doing *Hall of Thanes*`
 
 #### `O` optional
 
