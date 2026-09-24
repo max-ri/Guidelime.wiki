@@ -53,7 +53,7 @@ When a skill name is given, the guide is only selectable when the player has rea
 When a spell name is given, the guide is only selectable when the player has learned the given spell. (An example could be a guide that requires flying in Northrend and therefore be shown to players that have learned Cold Weather Flying.) The spell name may be followed by a positive number which specifies the rank of the spell the player has to have learned. The number can be prepended with a `<` to specify that the current rank should be below the given value. If no value is specified the default is 1 which means the player has to have the spell. Instead of a spell name you can also write `SP` followed by the numeric spell id.
 
 It is also possible to name game flavors the guide is written for. While selecting what guide files should be loaded for each game version is also possible by putting only the relevant file names into the specific toc-file, this provides another method to do so.
-For the possible names for game flavors see below [`A`](#a-faction-races-classes-reputations-skills-spells-game-flavors-this-step-applies-to).
+For the possible names for game flavors see the description of [`A`](#a-faction--races--classes--reputations--skills--spells--game-flavors-this-step-applies-to) below.
 
 Examples: 
 
