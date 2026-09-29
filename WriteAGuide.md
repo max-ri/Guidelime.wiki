@@ -38,9 +38,9 @@ If a guide contains multiple `NX` codes for selectable guides, different routes 
 
 Example: `[NX 6-12 Dun Morogh]`
 
-#### `GA` Faction / races / classes / reputations / skills / spells / game flavors this guide applies to
+#### `GA` Faction / races / classes / reputations / skills / spells / game flavors / game mode this guide applies to
 
-_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015 / support for game flavors added in 6.000)_
+_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015 / support for game flavors added in 6.000 / hardcore in 6.001)_
 
 Here you can set what players will be seeing your guide in the guides list. You can put any combination of a faction, races, classes, reputations, skills, or even spells here, separated by commas. Names are case-insensitive and can contain spaces (use English names). For reputation names you can leave out the leading 'The' and apostrophes. For guides for the starting zones you would put the respective races here. Later guides would only specify the faction. Maybe you are writing a guide only for a specific class? (Maybe for one of the lengthy class quest chains?) You can then put that class here and only players of that class will be able to see and select this guide.
 
@@ -53,7 +53,9 @@ When a skill name is given, the guide is only selectable when the player has rea
 When a spell name is given, the guide is only selectable when the player has learned the given spell. (An example could be a guide that requires flying in Northrend and therefore be shown to players that have learned Cold Weather Flying.) The spell name may be followed by a positive number which specifies the rank of the spell the player has to have learned. The number can be prepended with a `<` to specify that the current rank should be below the given value. If no value is specified the default is 1 which means the player has to have the spell. Instead of a spell name you can also write `SP` followed by the numeric spell id.
 
 It is also possible to name game flavors the guide is written for. While selecting what guide files should be loaded for each game version is also possible by putting only the relevant file names into the specific toc-file, this provides another method to do so.
-For the possible names for game flavors see the description of [`A`](#a-faction--races--classes--reputations--skills--spells--game-flavors-this-step-applies-to) below.
+For the possible names for game flavors see the description of [`A`](#a-faction--races--classes--reputations--skills--spells--game-flavors--game-mode-this-step-applies-to) below.
+
+You can also specify `Hardcore` or `Softcore` in order for the guide to be visible only in Hardcore or Non-Hardcore mode.
 
 Examples: 
 
@@ -331,9 +333,9 @@ Some examples:
 
 ### Codes that contain extra information concerning one step of your guide
 
-#### `A` Faction / races / classes / reputations / skills / spells / game flavors this step applies to
+#### `A` Faction / races / classes / reputations / skills / spells / game flavors / game mode this step applies to
 
-_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015 / support for item possession added in version 3.022 / support for game flavors added in 6.000)_
+_(support for reputations added in addon version 2.001 / support for skills and spells added in addon version 3.015 / support for item possession added in version 3.022 / support for game flavors added in 6.000 / hardcore in 6.001)_
 
 Similar to [`GA`](#ga-faction--races--classes--reputations--skills--spells-this-guide-applies-to) you can set to which players one step of your guide applies. Again you can put any combination of a faction, races, classes, reputations, skills, or spells here, separated by commas. 
 
@@ -360,6 +362,8 @@ It is also possible to name game flavors for which the current line will be show
 * `Cataclysm` (or `Cata`)
 * `Mists` (or `MOP`)
 * `Forever`
+
+You can also specify `Hardcore` or `Softcore` in order for the step to be visible only in Hardcore or Non-Hardcore mode.
 
 Examples:
 
@@ -390,6 +394,8 @@ Examples:
 `[A IT12382<1]` Shows for a player who cannot use the back entrance of Stratholme.
 
 `[A Forever] Consider doing *Hall of Thanes*`
+
+`[A Softcore] Jump of the cliff`
 
 #### `O` optional
 
