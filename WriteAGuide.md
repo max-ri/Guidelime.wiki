@@ -397,11 +397,13 @@ Examples:
 
 `[A Softcore] Jump of the cliff`
 
-#### `O` optional
+#### `O` / `C` / `OC` activate multiple steps and complete together with the next step
 
-If you mark one step as optional the next step in the guide will become active at the same time. The player is not required to complete this step in order to go on with the guide.
+If you mark a step with `[O]`as optional the next step in the guide will become active at the same time. The player is not required to complete this step in order to go on with the guide.
 
-When the `O` is followed by `C` this means that this step should be considered completed as well as soon as the next step is completed.  Sometimes a step is only required in order to start with the next (usually going somewhere). Therefore it will be considered completed once the next step is started.
+When marked with  `[C]` this means that this step should be considered completed as well as soon as the next step is completed.  Sometimes a step is only required in order to start with the next (usually going somewhere). Therefore it will be considered completed once the next step is started.
+
+Both can be combined as `[OC]`.
 
 Examples:
 
