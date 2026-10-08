@@ -14,7 +14,7 @@ The following codes can be used:
 
 ### Codes that contain information about your guide
 
-**These codes should each only be used once in your guide.** (If there is more than one of a kind, all but the last one will be ignored.) You can put them anywhere in your guide. At the beginning would make most sense. It makes no difference whether you put each on a separate line of text or all in the same line.
+**These codes should usually be used only once in your guide.** (Unless stated otherwise there is more than one of a kind, all but the last one will be ignored.) You can put them anywhere in your guide. At the beginning would make most sense. It makes no difference whether you put each on a separate line of text or all in the same line.
 
 #### `N` Name and level range of the guide 
 
@@ -36,17 +36,11 @@ Only guides selectable by the current player are listed as a possible choice. Se
 
 If a guide contains multiple `NX` codes for selectable guides, different routes are offered as alternatives. A link to each guide is presented.
 
+Also see the description of [`LI`](#li-name-and-level-range-of-a-linked-guide) below for a variant which can be used at any place in your guide.
+
 **Note:** Unlike other strings in your guide such as quest names the name and level range must be given exactly as it is written in the `N` tag of the referenced guide. It has to be an exact case-sensitive match.
 
 Example: `[NX 6-12 Dun Morogh]`
-
-#### `LI` Name and level range of a linked guide
-
-Like `NX` this allows to reference a different part of your guide. Unlike `NX` this is not shown at the end of the guide but can instead be used to show a clickable link at any place in your guide.
-
-**Note:** Unlike other strings in your guide such as quest names the name and level range must be given exactly as it is written in the `N` tag of the referenced guide. It has to be an exact case-sensitive match.
-
-Example: `[LI Hall of Thanes]`
 
 #### `GA` Faction / races / classes / reputations / skills / spells / game flavors / game mode this guide applies to
 
@@ -340,6 +334,14 @@ Some examples:
 `Use an [UI5996 Elixir of Water Breathing]`
 
 `Use your [H hearthsone][UI6948-]` (In this case the `UI` is not needed and could as well be omitted. It will be generated automatically for any step containing `H` as well as for most quest steps involving usable items unless automatic generation is disabled. See [`GI`](#gi-disable-automatic-generation-of-use-item-buttons).)
+
+#### `LI` Name and level range of a linked guide
+
+Like [`NX`](#li-name-and-level-range-of-the-next-guide) this allows to reference a different part of your guide. Unlike `NX` this is not shown at the end of the guide but can instead be used to show a clickable link at any place in your guide.
+
+**Note:** Unlike other strings in your guide such as quest names the name and level range must be given exactly as it is written in the `N` tag of the referenced guide. It has to be an exact case-sensitive match.
+
+Example: `[LI Hall of Thanes]`
 
 ### Codes that contain extra information concerning one step of your guide
 
