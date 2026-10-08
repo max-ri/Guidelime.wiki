@@ -30,13 +30,23 @@ Example: `[D My personal guide to the *gnome/dwarf* starting zone \\https://gith
 
 #### `NX` Name and level range of the next guide
 
-Whenever this is set and a player finishes your guide the user can proceed with the guide named here with only one click. So if you are writing a series of guides this should be used to connect one guide of the series with the next.
+Whenever this is set and a player finishes your guide the user can proceed with the guide named here with only one click. So if you are writing a series of guides this should be used to connect one guide of the series with the next. A line is added to the end of your guide with a clickable link.
 
 Only guides selectable by the current player are listed as a possible choice. See the description of [`GA`](#ga-faction--races--classes--reputations--skills--spells-this-guide-applies-to) below.
 
 If a guide contains multiple `NX` codes for selectable guides, different routes are offered as alternatives. A link to each guide is presented.
 
+**Note:** Unlike other strings in your guide such as quest names the name and level range must be given exactly as it is written in the `N` tag of the referenced guide. It has to be an exact case-sensitive match.
+
 Example: `[NX 6-12 Dun Morogh]`
+
+#### `LI` Name and level range of a linked guide
+
+Like `NX` this allows to reference a different part of your guide. Unlike `NX` this is not shown at the end of the guide but can instead be used to show a clickable link at any place in your guide.
+
+**Note:** Unlike other strings in your guide such as quest names the name and level range must be given exactly as it is written in the `N` tag of the referenced guide. It has to be an exact case-sensitive match.
+
+Example: `[LI Hall of Thanes]`
 
 #### `GA` Faction / races / classes / reputations / skills / spells / game flavors / game mode this guide applies to
 
