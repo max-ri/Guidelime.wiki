@@ -235,6 +235,8 @@ This can be used to add a button to the side of the guide window to cast a speci
 
 You need to specify either the id or the (English) name of the spell to be cast.  (You can find the id by looking at the url of the page of the item in any database website; e.g. Teleport: Stormwind would be 3561.) As the numeric id is unique it is the most reliable way to refer to a spell. Using the name of the spell might not work in every case. (All 'default' spells learned from a trainer should be supported.)
 
+After the id or name you can optionally specify the id of an NPC separated with a comma. This will combine the functionality of `TAR` and `SP`: The button will first try to target the NPC and afterwards cast a spell.
+
 You can specify the text shown for the step. Following the syntax for quests, if omitted the localized name is filled in automatically (e.g. `[SP3561]`) and putting `-` will only show the icon and omit the item name entirely (e.g. `[SP3561-]`).
 
 The step will be considered completed once the spell has been cast successfully.
@@ -250,6 +252,8 @@ Some examples:
 `Teleport to [SP TeleportStormwind Stormwind][A Mage]`
 
 `Return to Ebon Hold with [SP50977Death Gate][A DeathKnight]`
+
+`[SP TameBeast,2163] on [TAR2163]`
 
 ### Codes for steps with semi automatic completion detection
 
@@ -327,6 +331,8 @@ This can be used to add a button to the side of the guide window to quickly use 
 
 You need to specify the id of the item to be used.  (You can find the id by looking at the url of the page of the item in any database website; e.g. for the hearthstone this would be 6948.) If the id is `0` no button will be generated. This can be used to disable automatic generation of use item buttons for one step by writing `[UI0-]`.
 
+After the id you can optionally specify the id of an NPC separated with a comma. This will combine the functionality of `TAR` and `UI`: The button will first try to target the NPC and afterwards use the item. This is useful e.g. for many quests requiring to use an item on an NPC.
+
 You can specifiy the text shown for the step. Following the syntax for quests, if omitted the localized name is filled in automatically (e.g. `[UI6948]`) and putting `-` will only show the icon and omit the item name entirely (e.g. `[UI6948-]`).
 
 Some examples:
@@ -334,6 +340,8 @@ Some examples:
 `Use an [UI5996 Elixir of Water Breathing]`
 
 `Use your [H hearthsone][UI6948-]` (In this case the `UI` is not needed and could as well be omitted. It will be generated automatically for any step containing `H` as well as for most quest steps involving usable items unless automatic generation is disabled. See [`GI`](#gi-disable-automatic-generation-of-use-item-buttons).)
+
+`Use [UI17117,13016] on 5 Deeprun Rat [QC6661]`
 
 #### `LI` Name and level range of a linked guide
 
