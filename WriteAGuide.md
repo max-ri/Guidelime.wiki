@@ -177,11 +177,11 @@ _(added in addon version 2.001)_
 
 This step gets completed automatically as soon as the player reaches a certain amount of reputation points with a given faction.
 
-You have to specify the name of a faction. Names are case-insensitive and can contain spaces (use English names). You can leave out the leading 'The' and apostrophes. For a list of possible faction names see e.g. [https://wowpedia.fandom.com/wiki/FactionID](https://wowpedia.fandom.com/wiki/FactionID).
+You have to specify the name of a faction. Names are case-insensitive and can contain spaces (use English names). You can leave out the leading 'The' and apostrophes. For a list of possible faction names see e.g. [https://warcraft.wiki.gg/wiki/FactionID](https://warcraft.wiki.gg/wiki/FactionID).
 
 The reputation name may be followed by a positive or negative number which specifies how many points a player has to have gained (0 = Neutral). The number can be prepended with a '<' to specify that the current value should be below the given value. If no value is specified the default is 3000 which means the player has to have a Friendly standing.
 
-The value you have to specify here is the total number of points the player has increased or decreased from Neutral reputation. A Friendly standing is achieved at 3000 points, Honored at 9000 (3000 for Friendly plus an additional 6000), Revered at 21000, and Exalted at 42000. Standings below Neutral are specified with negative values: Unfriendly from 0 to -3000, Hostile from -3000 to -6000, and Hated below -6000. In order to specify that the bar towards the next standing should have reached a certain value you would choose the total number of points accordingly, e.g. having filled the bar from Honored to Revered half way (showing in game as 6000/12000 Honored) is represented by a value of 15000. (This is also explained e.g. at [https://wowpedia.fandom.com/wiki/API_GetFactionInfo](https://wowpedia.fandom.com/wiki/API_GetFactionInfo).)
+The value you have to specify here is the total number of points the player has increased or decreased from Neutral reputation. A Friendly standing is achieved at 3000 points, Honored at 9000 (3000 for Friendly plus an additional 6000), Revered at 21000, and Exalted at 42000. Standings below Neutral are specified with negative values: Unfriendly from 0 to -3000, Hostile from -3000 to -6000, and Hated below -6000. In order to specify that the bar towards the next standing should have reached a certain value you would choose the total number of points accordingly, e.g. having filled the bar from Honored to Revered half way (showing in game as 6000/12000 Honored) is represented by a value of 15000. (This is also explained e.g. at [https://warcraft.wiki.gg/wiki/API:GetFactionInfo](https://warcraft.wiki.gg/wiki/API:GetFactionInfo).)
 
 Finally you can specifiy the text shown for the step. Again following the syntax for quests, if omitted the localized reputation name is filled in automatically and putting `-` will not show any text.
 
@@ -235,7 +235,7 @@ This can be used to add a button to the side of the guide window to cast a speci
 
 You need to specify either the id or the (English) name of the spell to be cast.  (You can find the id by looking at the url of the page of the item in any database website; e.g. Teleport: Stormwind would be 3561.) As the numeric id is unique it is the most reliable way to refer to a spell. Using the name of the spell might not work in every case. (All 'default' spells learned from a trainer should be supported.)
 
-After the id or name you can optionally specify the id of an NPC separated with a comma. This will combine the functionality of `TAR` and `SP`: The button will first try to target the NPC and afterwards cast a spell.
+After the id or name you can optionally specify the id of an NPC separated with a comma. This will combine the functionality of [`TAR`](#tar-target-npc) and `SP`: The button will first try to target the NPC and afterwards cast a spell.
 
 You can specify the text shown for the step. Following the syntax for quests, if omitted the localized name is filled in automatically (e.g. `[SP3561]`) and putting `-` will only show the icon and omit the item name entirely (e.g. `[SP3561-]`).
 
@@ -331,7 +331,7 @@ This can be used to add a button to the side of the guide window to quickly use 
 
 You need to specify the id of the item to be used.  (You can find the id by looking at the url of the page of the item in any database website; e.g. for the hearthstone this would be 6948.) If the id is `0` no button will be generated. This can be used to disable automatic generation of use item buttons for one step by writing `[UI0-]`.
 
-After the id you can optionally specify the id of an NPC separated with a comma. This will combine the functionality of `TAR` and `UI`: The button will first try to target the NPC and afterwards use the item. This is useful e.g. for many quests requiring to use an item on an NPC.
+After the id you can optionally specify the id of an NPC separated with a comma. This will combine the functionality of [`TAR`](#tar-target-npc) and `UI`: The button will first try to target the NPC and afterwards use the item. This is useful e.g. for many quests requiring to use an item on an NPC.
 
 You can specifiy the text shown for the step. Following the syntax for quests, if omitted the localized name is filled in automatically (e.g. `[UI6948]`) and putting `-` will only show the icon and omit the item name entirely (e.g. `[UI6948-]`).
 
