@@ -18,7 +18,7 @@ The following codes can be used:
 
 #### `N` Name and level range of the guide 
 
-This sets the name and level range of your guide. This defines how the guide will show up in the guide selection list.
+This sets the *unique* name and level range of your guide. This defines how the guide will show up in the guide selection list.
 
 Example: `[N 1-6 Coldridge Valley]`
 
@@ -419,17 +419,15 @@ Examples:
 
 #### `O` / `C` / `OC` activate multiple steps and complete together with the next step
 
-If you mark a step with `[O]`as optional the next step in the guide will become active at the same time. The player is not required to complete this step in order to go on with the guide.
+If you mark a step with `[O]` as ongoing the next step in the guide will become active at the same time. The player is not required to complete this step in order to go on with the guide. Ongoing steps also stand out visually. When they become active they will be displayed with a red pin icon. They can optionally be always shown at the top of the guide window.
 
-When marked with  `[C]` this means that this step should be considered completed as well as soon as the next step is completed.  Sometimes a step is only required in order to start with the next (usually going somewhere). Therefore it will be considered completed once the next step is started.
+When a step is marked with `[C]` this means that this step should be considered completed as soon as the next step is completed. 
 
-Both can be combined as `[OC]`.
+More useful than `[C]` in most cases is the combination of both properties: `[OC]`. This means the next step will become active at the same time and as soon as the next step is completed this is completed as well. Sometimes a step is only required in order to start with the next (usually going somewhere). Therefore it will be considered completed once the next step is started.
 
 Examples:
 
 `Kill troggs along your way for [QC170 A New Threat][O]` (You do not have to kill all of the troggs for your quest just kill some while you are on your way to the next step. Therefore the next step will be active immediately when you reach this step.)
-
-`Kill trolls in the area for [QC182 The Troll Cave][O] until you are level [XP4]` (Note that here only killing the trolls is optional. Reaching level 4 is not. Therefore this step will be completed as soon as level 4 is reached even when not all trolls are killed.)
 
 `Grind up to the Dam[G46.05,13.61][OC]`
 
