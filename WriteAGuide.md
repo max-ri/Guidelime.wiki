@@ -433,3 +433,14 @@ Examples:
 
 `Take the tram to Stormwind[OC]
 Turn in [G 55.51,12.51 Stormwind City][QT2041 Speak with Shoni]`
+
+#### `OR` complete the step when any objective is completed
+ 
+By default a step is completed when all of its objectives are completed. When a step is marked with `[OR]`, it is completed as soon as one of its objectives is completed. Go to locations and text do not count as objectives.
+ 
+This is useful for instance for quests started by an item, such as the books in Season of Discovery. The quest becomes available after you loot the book, and you keep the book until you turn in the quest. With `[OR]` the step is skipped when the player already has the book or has already accepted or turned in the quest.
+ 
+Examples:
+ 
+`Loot [CI215815 Defensive Magics 101][OR][QA79948-]`
+`Loot [CI12341 Blackwood Fruit Sample][OR][QC4763-]`
