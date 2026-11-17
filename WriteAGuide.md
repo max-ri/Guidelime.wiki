@@ -443,4 +443,5 @@ This is useful for instance for quests started by an item, such as the books in 
 Examples:
  
 `Loot [CI215815 Defensive Magics 101][OR][QA79948-]`
+
 `Loot [CI12341 Blackwood Fruit Sample][OR][QC4763-]`
