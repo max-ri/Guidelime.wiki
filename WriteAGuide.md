@@ -445,3 +445,5 @@ Examples:
 `Loot [CI215815 Defensive Magics 101][OR][QA79948-]`
 
 `Loot [CI12341 Blackwood Fruit Sample][OR][QC4763-]`
+
+`[A Forever] Kill [TAR6123 Dark Iron Spy] for 1 [CI274268 Dark Iron Map][OR][QA96391-]`
