@@ -59,13 +59,17 @@ When a spell name is given, the guide is only selectable when the player has lea
 It is also possible to name game flavors the guide is written for. While selecting what guide files should be loaded for each game version is also possible by putting only the relevant file names into the specific toc-file, this provides another method to do so.
 For the possible names for game flavors see the description of [`A`](#a-faction--races--classes--reputations--skills--spells--game-flavors--game-mode-this-step-applies-to) below.
 
-You can also specify `Hardcore` or `Softcore` in order for the guide to be visible only in Hardcore or Non-Hardcore mode.
+Races, classes, and game flavors can be prepended with an exclamation mark for negation. So `[GA !NightElf]` means the guide applies to all races except Night Elves.
+
+You can also specify `Hardcore` or `Softcore` in order for the guide to be visible only in Hardcore or Non-Hardcore mode and `SOD` for Season of Discovery.
 
 Examples: 
 
 `[GA Dwarf,Gnome]`
 
 `[GA Aldor]`
+
+`[GA !Cata,!MOP]`
 
 #### `GL` Disable automatic generation of additional locations
 
@@ -383,13 +387,15 @@ It is also possible to name game flavors for which the current line will be show
 * `Mists` (or `MOP`)
 * `Forever`
 
-You can also specify `Hardcore` or `Softcore` in order for the step to be visible only in Hardcore or Non-Hardcore mode.
+Races, classes, and game flavors can be prepended with an exclamation mark for negation. So `[A !NightElf]` means the step applies to all races except Night Elves.
+
+You can also specify `Hardcore` or `Softcore` in order for the step to be visible only in Hardcore or Non-Hardcore mode and `SOD` for Season of Discovery.
 
 Examples:
 
 `Accept [QA3109 Encrypted Rune][A Dwarf,Rogue]` (This actually is the same as just `Accept [QA3109 Encrypted Rune]`)
 
-`In the troll cave keep left until you find and kill Grik'nir the Cold for [QC218 The Stolen Journal][A Warrior,Mage,Hunter,Rogue,Priest,Paladin]` (Warlocks take a different path in the cave as they are doing a class quest at the same time.)
+`In the troll cave keep left until you find and kill Grik'nir the Cold for [QC218 The Stolen Journal][A !Warlock]` (Warlocks take a different path in the cave as they are doing a class quest at the same time.)
 
 `[G41.71,38.64 Shattrath City]Take the elevator to Aldor Rise [A Aldor]`
 
@@ -442,7 +448,7 @@ This is useful for instance for quests started by an item, such as the books in 
  
 Examples:
  
-`Loot [CI215815 Defensive Magics 101][OR][QA79948-]`
+`[A SoD,Forever] Loot [CI215815 Defensive Magics 101][OR][QA79948-]`
 
 `Loot [CI12341 Blackwood Fruit Sample][OR][QC4763-]`
 
